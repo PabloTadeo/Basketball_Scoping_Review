@@ -1,0 +1,26 @@
+stage,n,notes
+Identification: Records identified through database searching,6927,After deduplication (basket_ASREVIEW_FINAL.csv)
+Identification: Duplicate records removed,NA,Deduplication performed upstream (see ASReview pipeline). Enter count manually.
+Screening: Records screened (title/abstract),6927,Automated screening with manual audit (01_audit_samples.R)
+Screening: Records excluded at title/abstract,2697,Automated exclusion based on PCC criteria (see exclusion reasons below)
+  Exclusion reason: Published before 2021,1651,61.2% of exclusions
+  Exclusion reason: No basketball population detected,643,23.8% of exclusions
+  Exclusion reason: Review/editorial/patent/opinion piece,107,4% of exclusions
+  Exclusion reason: Sociological/fan context without S&C component,102,3.8% of exclusions
+  Exclusion reason: Non-English language,82,3% of exclusions
+  Exclusion reason: Small sample (n<5) explicitly stated,80,3% of exclusions
+  Exclusion reason: Outcomes only psychological/tactical without S&C link,29,1.1% of exclusions
+  Exclusion reason: Published after May 2025 cutoff (check manually),2,0.1% of exclusions
+  Exclusion reason: Animal/in-vitro model,1,0% of exclusions
+Eligibility: Reports sought for full-text retrieval,4230,INCLUDE + MAYBE from title/abstract screening
+Eligibility: Reports not retrieved,NA,Enter count after full-text retrieval attempt
+Eligibility: Reports assessed for eligibility (full-text),NA,Enter count after full-text screening
+Eligibility: Reports excluded at full-text,NA,Enter count and reasons after full-text screening
+Included: Studies included in review,NA,Final count after full-text screening (enter manually)
+Included: INCLUDE at title/abstract (pre-full-text),1456,Records meeting all PCC criteria at title/abstract level
+Included: MAYBE at title/abstract (pending full-text),2774,Records needing full-text to verify eligibility
+Triage: MAYBE sub-classification (second layer),2774,Sub-classified by 03_maybe_second_layer_triage.R
+  Triage tier: MAYBE_TECH_WEAK,2299,82.9% of MAYBE
+  Triage tier: MAYBE_REVIEW_CITATION_CHASE,190,6.8% of MAYBE
+  Triage tier: MAYBE_NON_SNC_LIKELY,159,5.7% of MAYBE
+  Triage tier: MAYBE_TECH_STRONG,126,4.5% of MAYBE

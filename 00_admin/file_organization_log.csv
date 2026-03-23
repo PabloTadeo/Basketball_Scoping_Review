@@ -1,0 +1,59 @@
+timestamp,action,file,from,to,status,message
+2026-03-23 14:26:25,skip,basket_ASREVIEW_FINAL.csv,01_input_raw,01_input_raw,already_in_place,File already at destination
+2026-03-23 14:26:25,skip,basket_ASREVIEW_FIXED_LOCAL.csv,01_input_raw/asreview_project,01_input_raw/asreview_project,already_in_place,File already at destination
+2026-03-23 14:26:25,skip,basket_ASREVIEW_READY.ris,01_input_raw/asreview_project,01_input_raw/asreview_project,already_in_place,File already at destination
+2026-03-23 14:26:25,skip,basket_GOLDEN_READY.ris,01_input_raw/asreview_project,01_input_raw/asreview_project,already_in_place,File already at destination
+2026-03-23 14:26:25,skip,basket_MASTER_NO_RETRACTED.ris,01_input_raw/asreview_project,01_input_raw/asreview_project,already_in_place,File already at destination
+2026-03-23 14:26:25,skip,basket_clean_FINAL.ris,01_input_raw/asreview_project,01_input_raw/asreview_project,already_in_place,File already at destination
+2026-03-23 14:26:25,skip,basket_nuclear_clean.ris,01_input_raw/asreview_project,01_input_raw/asreview_project,already_in_place,File already at destination
+2026-03-23 14:26:25,skip,basket_raw.ris,01_input_raw/asreview_project,01_input_raw/asreview_project,already_in_place,File already at destination
+2026-03-23 14:26:25,skip,temp_basket_sanitized.ris,01_input_raw/asreview_project,01_input_raw/asreview_project,already_in_place,File already at destination
+2026-03-23 14:26:25,skip,basket_scoping_review.asreview,01_input_raw/asreview_project,01_input_raw/asreview_project,already_in_place,File already at destination
+2026-03-23 14:26:25,skip,Review_Agility_Manipulation_2026.asreview,01_input_raw/asreview_project,01_input_raw/asreview_project,already_in_place,File already at destination
+2026-03-23 14:26:25,skip,basket_screened_ALL.csv,02_screening_outputs,02_screening_outputs,already_in_place,File already at destination
+2026-03-23 14:26:25,skip,basket_screened_INCLUDE.csv,02_screening_outputs,02_screening_outputs,already_in_place,File already at destination
+2026-03-23 14:26:25,skip,basket_screened_MAYBE.csv,02_screening_outputs,02_screening_outputs,already_in_place,File already at destination
+2026-03-23 14:26:25,skip,basket_screened_EXCLUDE.csv,02_screening_outputs,02_screening_outputs,already_in_place,File already at destination
+2026-03-23 14:26:25,rename,basket_screening_report.md,/Volumes/ADATA HD710 PRO/Basketball_Scoping_Review,02_screening_outputs,collision_renamed,Destination existed; renamed to basket_screening_report_20260323_142625.md
+2026-03-23 14:26:25,move,basket_screening_report.md,/Volumes/ADATA HD710 PRO/Basketball_Scoping_Review,02_screening_outputs,success,Moved via file.rename()
+2026-03-23 14:26:25,skip,screening_script.R,03_scripts,03_scripts,already_in_place,File already at destination
+2026-03-23 14:26:25,skip,01_audit_samples.R,03_scripts,03_scripts,already_in_place,File already at destination
+2026-03-23 14:26:25,skip,02_regex_refinement_diagnostics.R,03_scripts,03_scripts,already_in_place,File already at destination
+2026-03-23 14:26:25,skip,03_maybe_second_layer_triage.R,03_scripts,03_scripts,already_in_place,File already at destination
+2026-03-23 14:26:25,skip,04_prisma_flow_generator.R,03_scripts,03_scripts,already_in_place,File already at destination
+2026-03-23 14:26:25,skip,05_audit_QA_kappa_PRISMA.R,03_scripts,03_scripts,already_in_place,File already at destination
+2026-03-23 14:26:25,skip,lexicons_config.R,03_scripts,03_scripts,already_in_place,File already at destination
+2026-03-23 14:26:25,skip,ASReview_Prioritization_Script.R,03_scripts,03_scripts,already_in_place,File already at destination
+2026-03-23 14:26:25,skip,ASReview_Validation_and_Batching.R,03_scripts,03_scripts,already_in_place,File already at destination
+2026-03-23 14:26:25,skip,audit_INCLUDE_75.csv,04_audit_QA,04_audit_QA,already_in_place,File already at destination
+2026-03-23 14:26:25,skip,audit_MAYBE_75.csv,04_audit_QA,04_audit_QA,already_in_place,File already at destination
+2026-03-23 14:26:25,skip,audit_EXCLUDE_no_basketball_75.csv,04_audit_QA,04_audit_QA,already_in_place,File already at destination
+2026-03-23 14:26:25,skip,audit_instructions.md,04_audit_QA,04_audit_QA,already_in_place,File already at destination
+2026-03-23 14:26:25,skip,audit_QA_merged.csv,04_audit_QA,04_audit_QA,already_in_place,File already at destination
+2026-03-23 14:26:25,skip,audit_QA_report.md,04_audit_QA,04_audit_QA,already_in_place,File already at destination
+2026-03-23 14:26:25,skip,audit_confusion_algo_vs_r1.csv,?,04_audit_QA,not_found,File not found in WD root or Parte 1
+2026-03-23 14:26:25,skip,audit_confusion_r1_vs_r2.csv,?,04_audit_QA,not_found,File not found in WD root or Parte 1
+2026-03-23 14:26:25,skip,audit_metrics_summary.csv,04_audit_QA,04_audit_QA,already_in_place,File already at destination
+2026-03-23 14:26:25,skip,basket_MAYBE_triaged.csv,05_maybe_triage,05_maybe_triage,already_in_place,File already at destination
+2026-03-23 14:26:25,skip,MAYBE_TECH_STRONG.csv,05_maybe_triage,05_maybe_triage,already_in_place,File already at destination
+2026-03-23 14:26:25,skip,MAYBE_TECH_WEAK.csv,05_maybe_triage,05_maybe_triage,already_in_place,File already at destination
+2026-03-23 14:26:25,skip,MAYBE_REVIEW_CITATION_CHASE.csv,05_maybe_triage,05_maybe_triage,already_in_place,File already at destination
+2026-03-23 14:26:25,skip,MAYBE_NON_SNC_LIKELY.csv,05_maybe_triage,05_maybe_triage,already_in_place,File already at destination
+2026-03-23 14:26:25,skip,maybe_triage_report.md,05_maybe_triage,05_maybe_triage,already_in_place,File already at destination
+2026-03-23 14:26:25,skip,fulltext_screening_template.csv,06_fulltext,06_fulltext,already_in_place,File already at destination
+2026-03-23 14:26:25,skip,fulltext_exclusion_vocab.md,06_fulltext,06_fulltext,already_in_place,File already at destination
+2026-03-23 14:26:25,skip,prisma_counts.csv,07_prisma,07_prisma,already_in_place,File already at destination
+2026-03-23 14:26:25,skip,prisma_flow_notes.md,07_prisma,07_prisma,already_in_place,File already at destination
+2026-03-23 14:26:25,skip,prisma_flow_diagram.html,07_prisma,07_prisma,already_in_place,File already at destination
+2026-03-23 14:26:25,skip,regex_diagnostic_report.md,08_reports_diagnostics,08_reports_diagnostics,already_in_place,File already at destination
+2026-03-23 14:26:25,skip,analisis_errores_falsos_negativos.csv,99_archive,99_archive,already_in_place,File already at destination
+2026-03-23 14:26:25,skip,articulos_etiquetados.csv,99_archive,99_archive,already_in_place,File already at destination
+2026-03-23 14:26:25,skip,lote_1_top50_registro.csv,99_archive,99_archive,already_in_place,File already at destination
+2026-03-23 14:26:25,skip,lote_para_claude_1.txt,99_archive,99_archive,already_in_place,File already at destination
+2026-03-23 14:26:25,skip,metricas_para_manuscrito.csv,99_archive,99_archive,already_in_place,File already at destination
+2026-03-23 14:26:25,skip,prioridad_para_revisar.csv,99_archive,99_archive,already_in_place,File already at destination
+2026-03-23 14:26:25,skip,not_revelant_waves_chart.png,99_archive,99_archive,already_in_place,File already at destination
+2026-03-23 14:26:25,skip,progress_density_chart.png,99_archive,99_archive,already_in_place,File already at destination
+2026-03-23 14:26:25,skip,progress_recall_chart.png,99_archive,99_archive,already_in_place,File already at destination
+2026-03-23 14:26:25,skip,Basketball_review.Rmd,/Volumes/ADATA HD710 PRO/Basketball_Scoping_Review/Parte 1,99_archive,already_in_place,Identical file already at destination (same size)
+2026-03-23 14:26:25,unrouted,Basketball_review.Rmd,Parte 1,Parte 1,warning,File remains in Parte 1 — no routing rule defined

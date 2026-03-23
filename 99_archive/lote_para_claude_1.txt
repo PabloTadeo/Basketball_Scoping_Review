@@ -1,0 +1,712 @@
+═══════════════════════════════════════════════════════════════════════════
+LOTE 1: TOP 50 ARTÍCULOS PARA REVISIÓN
+Generado: 2026-02-02 10:52:31.949048
+Rango de scores: 36 - 20
+═══════════════════════════════════════════════════════════════════════════
+
+INSTRUCCIONES PARA CLAUDE:
+Para cada artículo, indica: INCLUIR / EXCLUIR / DUDOSO
+Justifica brevemente tu decisión.
+
+═══════════════════════════════════════════════════════════════════════════
+
+ARTÍCULO 1 [Score: 36]
+---------------------------------------------------------------------------
+
+TÍTULO: Numerical simulation of lower limb forces during basketball pivot movements investigating injury prevention strategies
+
+ABSTRACT:
+Basketball is a dynamic sport characterized by high-intensity movements such as pivoting, cutting, and jumping, which place significant biomechanical stress on the lower limbs. These movements increase the risk of injury, particularly to the knee, ankle, and hip joints. This study investigates the biomechanical forces acting on the lower limbs during basketball pivot movements, explicitly focusing on injury prevention strategies. Using advanced biomechanical modeling techniques, including Motion Capture System (MCS), Force Plate Measurements (FPM), and electromyography (EMG), the study quantifies joint forces, muscle activation patterns, and Ground Reaction Forces (GRF) during pivoting, cutting, and jumping. A fatigue protocol was incorporated to examine how fatigue impacts force distribution and injury risk, with particular attention to Anterior Cruciate Ligament (ACL) strain and meniscal damage. Finite Element Analysis (FEA) and inverse dynamics modeling were employed to simulate the internal forces acting on the knee, ankle, and hip joints, providing insights into the injury mechanisms associated with basketball movements. The kinematic analysis reveals that jumping produces the highest knee flexion (52.3^0) and extension (130.8^0), with maximum angular velocity (332.7 deg/s) and acceleration (1456.8 deg/s2), indicating the explosive nature of the movement. In the kinetic analysis, vertical GRF is highest during jumping, reaching 1897.4 N, while the knee joint reaction force peaks at 2876.3 N. A fatigue protocol was incorporated, showing that post-fatigue vertical GRF increased by 4%-5%, knee joint moments rose by 6%-8%, and quadriceps and hamstring activation dropped by 7%-8%. FEA highlighted that ACL stress is highest during jumping (23.1 MPa), with corresponding ACL strain at 9.7%. The results highlight that fatigue exacerbates joint loading and reduces muscle efficiency, increasing injury risks, especially during high-impact movements. This study provides practical recommendations for training regimens to enhance muscle coordination and reduce the likelihood of lower limb injuries among basketball players. Copyright (c) 2024 by author(s).
+
+DECISIÓN: [  ] INCLUIR  [  ] EXCLUIR  [  ] DUDOSO
+JUSTIFICACIÓN:
+
+
+═══════════════════════════════════════════════════════════════════════════
+
+ARTÍCULO 2 [Score: 27]
+---------------------------------------------------------------------------
+
+TÍTULO: Effects of Fatigue and Unanticipated Factors on Knee Joint Biomechanics in Female Basketball Players during Cutting
+
+ABSTRACT:
+(1) This study examined the impact of fatigue and unanticipated factors on knee biomechanics during sidestep cutting and lateral shuffling in female basketball players, assessing the potential for non-contact anterior cruciate ligament (ACL) injuries. (2) Twenty-four female basketball players underwent fatigue induction and unanticipated change of direction tests, and kinematic and kinetic parameters were collected before and after fatigue with a Vicon motion capture system and Kistler ground reaction force (GRF) sensor. (3) Analysis using two-way repeated-measures ANOVA showed no significant interaction between fatigue and unanticipated factors on joint kinematics and kinetics. Unanticipated conditions significantly increased the knee joint flexion and extension angle (p < 0.01), decreased the knee flexion moment under anticipated conditions, and increased the knee valgus moment after fatigue (p <= 0.05). One-dimensional statistical parametric mapping (SPM1d) results indicated significant differences in GRF during sidestep cutting and knee inversion and rotation moments during lateral shuffling post-fatigue. (4) Unanticipated factors had a greater impact on knee load patterns, raising ACL injury risk. Fatigue and unanticipated factors were independent risk factors and should be considered separately in training programs to prevent lower limb injuries.
+
+DECISIÓN: [  ] INCLUIR  [  ] EXCLUIR  [  ] DUDOSO
+JUSTIFICACIÓN:
+
+
+═══════════════════════════════════════════════════════════════════════════
+
+ARTÍCULO 3 [Score: 27]
+---------------------------------------------------------------------------
+
+TÍTULO: Effect of a neuromuscular training program on the kinetics and kinematics of jumping tasks
+
+ABSTRACT:
+Background: Altered motor control strategies are a proposed cause of the female athlete's increased risk for noncontact anterior cruciate ligament injury. Injury prevention programs have shown promising results in decreasing the incidence of anterior cruciate ligament injury. Purpose: To evaluate the effect of the Kerlan-Jobe Orthopaedic Clinic Modified Neuromuscular Training Program on the biomechanics of select jumping tasks in the female collegiate athlete. Study Design: Controlled laboratory study. Methods: Thirty female National Collegiate Athletic Association Division I soccer and basketball players performed vertical jump, hopping tests, and 2 jumping tasks (drop jump and stop jump). All subjects completed a 6-week neuromuscular training program with core strengthening and plyometric training. Three-dimensional motion analysis and force plate data were used to compare the kinetics and kinematics of jumping tasks before and after training. Results: Dynamic knee valgus moment during the stance phase of stop jump tasks decreased after completion of the neuromuscular training program (P =.04), but differences were not observed for the drop jump. Initial knee flexion (P =.003) and maximum knee flexion (P =.006) angles increased during the stance phase of drop jumps after training, but differences were not observed for the stop jump. The athletes showed improved performance in vertical jump ( P <.001), right 1-legged hop (P <.001), and left 1-legged hop (P <.001). Conclusion: Completion of a 6-week neuromuscular training program improved select athletic performance measures and changed movement patterns during jumping tasks in the subject population. Clinical Relevance: The use of this neuromuscular training program could potentially modify the collegiate athlete's motion strategies, improve performance, and lower the athlete's risk for injury. (c) 2008 American Orthopaedic Society for Sports Medicine.
+
+DECISIÓN: [  ] INCLUIR  [  ] EXCLUIR  [  ] DUDOSO
+JUSTIFICACIÓN:
+
+
+═══════════════════════════════════════════════════════════════════════════
+
+ARTÍCULO 4 [Score: 26]
+---------------------------------------------------------------------------
+
+TÍTULO: Verbal instructions acutely affect drop vertical jump biomechanics - Implications for athletic performance and injury risk assessments
+
+ABSTRACT:
+Biomechanical quantities acquired during the drop vertical jump (DVJ) are used in the assessment of athletic performance and injury risk. The objective was to examine the impact of different verbal instructions on spatiotemporal, kinematic, and kinetic variables commonly included in such assessments. Ten men and 10 women from local varsity and club volleyball, basketball, figure skating, and track and field teams volunteered to participate. The athletes performed DVJs after given instructions to minimize ground contact time (CT), maximize jump height (HT), and synchronously extend the lower extremity joints (EX). Between the CT, HT, and EX conditions, body segment and joint angles were compared together with characteristics of vertical ground reaction force (GRF), whole-body power output, stiffness, and center-of-mass displacement time histories. Verbal instructions were found to influence nearly all of the spatiotemporal, body segment and joint kinematic, and kinetic variables that were statistically analyzed. Particularly noteworthy was the finding that athletic performance indices (e.g., jump height, power output, vertical stiffness, and reactive strength index) and lower extremity injury risk markers (e.g., peak vertical GRF and frontal plane knee angle) were significantly different (p <= 0.05) between the CT, HT, and EX conditions. The findings of this study suggest that verbal instructions should be controlled and/or clearly documented when using the DVJ to assess athletic performance potential and injury risk. Moreover, practitioners who devise performance enhancement and injury prevention strategies based on DVJ assessments are advised to consider that "coaching" or "cueing" during the task execution could impact conclusions drawn. (c) 2015 National Strength and Conditioning Association.
+
+DECISIÓN: [  ] INCLUIR  [  ] EXCLUIR  [  ] DUDOSO
+JUSTIFICACIÓN:
+
+
+═══════════════════════════════════════════════════════════════════════════
+
+ARTÍCULO 5 [Score: 26]
+---------------------------------------------------------------------------
+
+TÍTULO: The Immediate Effects of Expert and Dyad External Focus Feedback on Drop Landing Biomechanics in Female Athletes: An Instrumented Field Study
+
+ABSTRACT:
+BACKGROUND: Anterior Cruciate Ligament (ACL) injury prevention interventions have used trained experts to ensure quality feedback. Dyad (peer) feedback may be a more cost-effective method to deliver feedback to athletes. PURPOSE: To determine the immediate effects of dyad versus expert feedback on drop landing kinematics and kinetics in female athletes. STUDY DESIGN: Cohort study. SETTING: College gymnasium. METHODS: Two teams (one female basketball and one female volleyball), from a local college, were team randomized to dyad feedback (volleyball team) or expert feedback (basketball team) (13 expert, 19+/-0.87years, 1.7+/-0.09m, 68.04+/-7.21kg) (10 dyad 19.4+/-1.07years, 1.73+/-0.08m, 72.18+/-11.23kg). Participants completed drop vertical jumps at two different time points (pre- and post-feedback). Knee flexion and abduction displacement were assessed with Inertial Measurement Units (IMUs) and vertical ground reaction force (vGRF) was assessed with a force plate during the landing phase of the drop vertical jump and compared across groups and condition (pre- and post-feedback) with a repeated measures ANCOVA a priori <0.02 was set for multiple tests conducted. RESULTS: There were no significant differences between groups for flexion displacement. There was a significant change pre- to post- (decrease 4.65 p=0.01) in abduction displacement, with no group effect. There was a significant interaction of group by condition (p=0.01) for vGRF with no difference between groups before feedback (p>0.05). Between groups there was a decrease of vGRF in the expert group (difference 0.45 N*bw-1, p=0.01) at post-feedback relative to dyad. Within the expert group there was a significant difference between pre- and post-feedback (difference 0.72 N*bw-1, p=0.01), while the dyad group did not change pre- to post-feedback (difference 0.18 N*bw-1, p=0.67). CONCLUSION: Movement screening experts giving real-time feedback were successful in improving key injury-risk kinematics and kinetics in female athletes, while dyad feedback only improved kinematics, indicating that expert feedback may be needed to ensure changes in kinematics and kinetics. LEVEL OF EVIDENCE: 2.
+
+DECISIÓN: [  ] INCLUIR  [  ] EXCLUIR  [  ] DUDOSO
+JUSTIFICACIÓN:
+
+
+═══════════════════════════════════════════════════════════════════════════
+
+ARTÍCULO 6 [Score: 25]
+---------------------------------------------------------------------------
+
+TÍTULO: Differences in Muscle Activities and Kinematics between Forefoot Strike and Rearfoot Strike in the Lower Limb during 180^0 Turns
+
+ABSTRACT:
+BackgroundA forefoot strike (FFS) could be a safer landing technique than a rearfoot strike (RFS) during a cutting motion to prevent anterior cruciate ligament (ACL) injury.PurposeThis study aimed to determine the joint angles, ground reaction force (GRF), and muscle activity levels associated with FFS and RFS landings during 180 degrees turns.Study designCross-sectional studyMethodsFourteen male soccer players from the University of Tsukuba football (soccer) club participated in this study. The FFS consisted of initial contact with the toes on the force plates followed by the rearfoot; meanwhile, the initial contact was performed with the heels on the force plates followed by the forefoot for the RFS. Ankle, knee, and hip joint angles were recorded using a three-dimensional motion capture system. GRFs were measured using a force plate. Gluteus medius (GM), rectus femoris (RF), vastus medialis (VM), vastus lateralis (VL), semitendinosus (ST), biceps femoris (BF), tibialis anterior (TA), and lateral gastrocnemius (GL) activities were measured by electromyography.ResultsThe activities of GM, GL, and ST from initial contact to early periods during landing into the ground with the FFS are larger than those with RFS. In addition, the results showed significant differences in lower-limb angles and GRFs between the FFS and RFS.ConclusionThese results suggest that there might be differences in ACL injury risk during a 180 degrees turn between the FFS and the RFS pattern. An investigation into the grounding method that prevents injury is necessary in future studies.
+
+DECISIÓN: [  ] INCLUIR  [  ] EXCLUIR  [  ] DUDOSO
+JUSTIFICACIÓN:
+
+
+═══════════════════════════════════════════════════════════════════════════
+
+ARTÍCULO 7 [Score: 25]
+---------------------------------------------------------------------------
+
+TÍTULO: The impact of fatigue on the jumping mechanics and injury risk of basketball players
+
+ABSTRACT:
+Fatigue can significantly alter an athlete's biomechanics and performance, which can increase their risk of injury. Important basketball moves like jump shots (JS) and countermovement jumps (CMJ) primarily use the muscles in the lower back and lower limbs. Basketball players' jumping mechanics, performance, and risk of injury during CMJ, JS, and ankle sprains were all examined. A total of 415 male collegiate basketball players participated in the league, this season representing varying levels of jumping mechanics. Surface electromyography, a force plate, and a 3D motion analysis system were used to gather data. Field-goal percentage, the center of mass's (CM) lowest point, joint angles during takeoff and landing, and Electromyography data from the lower leg muscles, erector spinae limbal, and rectus femoris were among the parameters that were recorded. Lower back muscle tiredness was created, and performance was evaluated after the fatigue. Data was analyzed using SPSS, with paired-sample t-tests, logistic, and Multiple Regression tests employed to examine the impact of fatigue on performance and injury risk. These tests assessed how fatigue affects shooting accuracy and joint angles, and increases the chance of injuries in basketball players. Following a period of tiredness, athletes' field-goal percentages significantly decreased, whereas their CM lowest point increased on jump shots. In both CMJ and JS, fatigue leads to reduced knee flexion angles and increased ankle plantar flexion during landing, changing the contribution ratio of both legs. Due to impaired mechanics, these biomechanical changes suggest an increased probability of ankle sprains and an elevated risk of damage, especially during landing. The risk of lower back, knee, and ankle injuries increased due to major athletic impairments and altered landing mechanics caused by lower back muscular fatigue. To reduce basketball players' risk of injury, these data highlight how crucial it is to address fatigue in training and recovery plans. (c) 2025 by author(s).
+
+DECISIÓN: [  ] INCLUIR  [  ] EXCLUIR  [  ] DUDOSO
+JUSTIFICACIÓN:
+
+
+═══════════════════════════════════════════════════════════════════════════
+
+ARTÍCULO 8 [Score: 25]
+---------------------------------------------------------------------------
+
+TÍTULO: Impact of mental fatigue on lower limb biomechanics and non-contact anterior cruciate ligament injury risk in basketball players during the stop-jump task: a self-controlled trial
+
+ABSTRACT:
+Background: Non-contact anterior cruciate ligament (ACL) injuries are prevalent among basketball players, particularly during abrupt stop-jump actions. Most existing studies have focused primarily on the impact of physical fatigue on athletic performance, often overlooking the critical role of mental fatigue (MF). The MF experienced in high-intensity game scenarios may further increase the risk of non-contact ACL injuries by altering lower limb biomechanical characteristics; however, the underlying mechanisms remain unclear. This study aimed to investigate the effects of mental fatigue on lower limb biomechanics during stop-jump tasks in basketball players and evaluate its potential contribution to ACL injury risk factors. Methods: A total of 38 basketball players were recruited via a self-controlled study design. MF was induced through a 45-minute Stroop task, with fatigue levels assessed via the visual analogue scale (VAS). Infrared motion capture systems, force platforms, and surface electromyography (EMG) devices were used to measure changes in kinematic, kinetic, and surface EMG data before and after MF intervention. The Wilcoxon signed-rank test was applied to analyse the effects of MF on lower limb biomechanical characteristics. Results: Following the induction of MF, significant decreases were observed in the knee flexion angle (z = -2.211, P = 0.02), internal rotation angle (z = -2.228, P = 0.02), internal rotation moment (z = -2.178, P = 0.02), and median frequency (MDF) of the rectus femoris (z = -3.009, P < 0.01), biceps femoris (z = -3.285, P < 0.01), tibialis anterior (z = -3.053, P < 0.01), and gastrocnemius (z = -2.110, P = 0.03). Conversely, significant increases were noted in the peak vertical ground reaction force (z = -2.015, P = 0.04) and knee extension moment (z = -2.162, P = 0.03). Conclusions: MF negatively impacts the biomechanics of the lower extremities during abrupt stop jumps in basketball players, potentially increasing the risk of non-contact ACL injury. (c) The Author(s) 2025.
+
+DECISIÓN: [  ] INCLUIR  [  ] EXCLUIR  [  ] DUDOSO
+JUSTIFICACIÓN:
+
+
+═══════════════════════════════════════════════════════════════════════════
+
+ARTÍCULO 9 [Score: 24]
+---------------------------------------------------------------------------
+
+TÍTULO: Machine Learning for Predicting Lower Extremity Muscle Strain in National Basketball Association Athletes
+
+ABSTRACT:
+BACKGROUND: In professional sports, injuries resulting in loss of playing time have serious implications for both the athlete and the organization. Efforts to quantify injury probability utilizing machine learning have been met with renewed interest, and the development of effective models has the potential to supplement the decision-making process of team physicians. PURPOSE/HYPOTHESIS: The purpose of this study was to (1) characterize the epidemiology of time-loss lower extremity muscle strains (LEMSs) in the National Basketball Association (NBA) from 1999 to 2019 and (2) determine the validity of a machine-learning model in predicting injury risk. It was hypothesized that time-loss LEMSs would be infrequent in this cohort and that a machine-learning model would outperform conventional methods in the prediction of injury risk. STUDY DESIGN: Case-control study; Level of evidence, 3. METHODS: Performance data and rates of the 4 major muscle strain injury types (hamstring, quadriceps, calf, and groin) were compiled from the 1999 to 2019 NBA seasons. Injuries included all publicly reported injuries that resulted in lost playing time. Models to predict the occurrence of a LEMS were generated using random forest, extreme gradient boosting (XGBoost), neural network, support vector machines, elastic net penalized logistic regression, and generalized logistic regression. Performance was compared utilizing discrimination, calibration, decision curve analysis, and the Brier score. RESULTS: A total of 736 LEMSs resulting in lost playing time occurred among 2103 athletes. Important variables for predicting LEMS included previous number of lower extremity injuries; age; recent history of injuries to the ankle, hamstring, or groin; and recent history of concussion as well as 3-point attempt rate and free throw attempt rate. The XGBoost machine achieved the best performance based on discrimination assessed via internal validation (area under the receiver operating characteristic curve, 0.840), calibration, and decision curve analysis. CONCLUSION: Machine learning algorithms such as XGBoost outperformed logistic regression in the prediction of a LEMS that will result in lost time. Several variables increased the risk of LEMS, including a history of various lower extremity injuries, recent concussion, and total number of previous injuries.
+
+DECISIÓN: [  ] INCLUIR  [  ] EXCLUIR  [  ] DUDOSO
+JUSTIFICACIÓN:
+
+
+═══════════════════════════════════════════════════════════════════════════
+
+ARTÍCULO 10 [Score: 24]
+---------------------------------------------------------------------------
+
+TÍTULO: Effect of different landing actions on knee joint biomechanics of female college athletes: Based on opensim simulation
+
+ABSTRACT:
+Background: The anterior cruciate ligament (ACL) is one of the most injurious parts of the knee in the biomechanical environment during landing actions. The purpose of this study was to compare the lower limb differences in movement patterns, muscle forces and ACL forces during drop landing (DL), drop vertical jump (DVJ) and forward vertical jump (FVJ). Methods: Eleven basketball and volleyball female college athletes (Division II and I) were recruited. Landing actions of DL, DVJ and FVJ, kinematics and dynamics data were collected synchronously using a motion capture system. OpenSim was used to calculate the ACL load, knee joint angle and moment, and muscle force. Results: At initial contact, different landing movements influenced knee flexion angle; DL action was significantly less than FVJ action (p = 0.046). Different landing actions affected quadriceps femoris forces; FVJ was significantly greater than DL and DVJ actions (p = 0.002 and p = 0.037, respectively). However, different landing movements had no significant effects on other variables (knee extension moment, knee valgus angle and moment, hamstring and gastrocnemius muscle forces, and ACL forces) (p > 0.050). Conclusion: There was no significant difference in the knee valgus, knee valgus moment, and the ACL forces between the three landing actions. However, knee flexion angle, knee extension moments sagittal factors, and quadriceps and gastrocnemius forces are critical factors for ACL injury. The DL action had a significantly smaller knee flexion angle, which may increase the risk of ACL injury, and not recommended to assess the risk of ACL injuries. The FVJ action had a larger knee flexion angle and higher quadriceps femoris forces that were more in line with daily training and competition needs. Therefore, it is recommended to use FVJ action in future studies on risk assessment of ACL injuries and injury prevention in female college athletes.
+
+DECISIÓN: [  ] INCLUIR  [  ] EXCLUIR  [  ] DUDOSO
+JUSTIFICACIÓN:
+
+
+═══════════════════════════════════════════════════════════════════════════
+
+ARTÍCULO 11 [Score: 24]
+---------------------------------------------------------------------------
+
+TÍTULO: Effects of combined plyometric and resistance training in biomechanical variables of the vertical jump in basketball players; [Efecto del entrenamiento combinado de fuerza y pliometr'ia en variables biomec'anicas del salto vertical en jugadoras de baloncesto]
+
+ABSTRACT:
+Purpose. The purpose of this investigation was determine and compare de effects of a combined plyometric and resistance training in the jump performance and the variables of force applied, velocity and displacement of the center of mass during the countermovement jump. Material and Method. Twenty five woman basketball players participated in this study and they were randomized assigned in two groups: A training group (n = 13) and a control group (n = 12). The training group performed 2 sessions per week of a combined plyometric and resistance training: Deep squat (55-65% of 1RM of 3-6 repetitions) and jumps (5-7 series of 5 jumps). The countermovement jump was measured before and after 6 weeks of training. Results. The jump height showed a substantial increase after the training intervention (12.2%). In addition, the maximum velocity of the center of mass during the downward movement phase showed an increase (14.0). The crouch position was a 10.9% deeper after the training intervention. No differences were found in the force application variables of the countermovement when the training intervention ended. Conclusion. The outcomes of this investigation show that the combined training improve the jumping performance in women basketball players and modify the velocity and displacement of the center of mas during the countermovement jump. (c) 2017 Federacion Espanola de Docentes de Educacion Fisica. All rights reserved.
+
+DECISIÓN: [  ] INCLUIR  [  ] EXCLUIR  [  ] DUDOSO
+JUSTIFICACIÓN:
+
+
+═══════════════════════════════════════════════════════════════════════════
+
+ARTÍCULO 12 [Score: 24]
+---------------------------------------------------------------------------
+
+TÍTULO: Comparative analysis of measurement systems and methods for force and velocity determinations in loaded and unloaded vertical jumps
+
+ABSTRACT:
+Vertical force and velocity are key elements for evaluating jump performance. This study investigated the measurement agreement of force and velocity computed from kinetics, using a force platform, and from kinematics, using a motion capture system, during unloaded and loaded (+20% of body weight) vertical jumps. Synchronized kinetics and kinematics recordings were taken from 23 young basketball players while performing countermovement jumps (CMJ) and squat jumps (SJ). Five measurement of force and nine of velocity were analysed to evaluate the impact of different approaches on results interpretation. Results were compared within groups, intra class correlation and Bland-Altman analyses. Our result showed that loaded conditions did not affect the force estimation through double differentiation of kinematics data, however in SJ a systematic error appeared. Motion capture system and force platform disagreements on different velocity computations were detected, which increased in loaded conditions. Also, we observed a low agreement between a theorical approach of velocity estimation and force platform. Our findings indicate a disparity in measurement agreement of vertical force and velocity across alternative computation techniques and conditions (loads and vertical jump type), and therefore care must be taken while choosing a methodology for evaluating these important variables. (c) 2025 International Society of Biomechanics in Sports.
+
+DECISIÓN: [  ] INCLUIR  [  ] EXCLUIR  [  ] DUDOSO
+JUSTIFICACIÓN:
+
+
+═══════════════════════════════════════════════════════════════════════════
+
+ARTÍCULO 13 [Score: 23]
+---------------------------------------------------------------------------
+
+TÍTULO: Effects of plyometric training techniques on vertical jump performance of basketball players
+
+ABSTRACT:
+The aim of our study was to compare the effects of two different plyometric training programs (targeting knee extensors or plantar flexors) on jump height and strength of leg muscles. Twenty-nine male basketball players were assigned to the knee-flexed (KF), knee-extended (KE), or control groups. In addition to regular training, the KF group performed plyometric jumps (10 sets of 10 jumps, 3 sessions/week, 4 weeks) from 50 cm boxes with the knee flexed (90^0-120^0), whereas the KE group performed the jumps from 30 cm boxes with the knee much more extended (130^0-170^0). Jumping ability was evaluated with squat jumps (SJs), countermovement jumps (CMJs), and drop jumps from 20 cm (DJ(20)) and 40 cm (DJ(40)). Knee and ankle muscles were assessed during maximal isokinetic and isometric tests, and EMG activity was recorded from vastus lateralis and medial gastrocnemius. The KF group increased SJ (+10%, d = 0.86) and CMJ (+11%, d = 0.70) but decreased DJ(40) height (-7%, d = -0.40). Conversely, the KE group increased DJ(20) (+10%, d = 0.74) and DJ(40) (+12%, d = 0.77) but decreased SJ height (-4%, d = -0.23). The reactivity index during DJs increased (+10% for DJ(20), d = 0.47; +20% for DJ(40), d = 0.91) for the KE group but decreased (-10%, d = -0.48) for the KF group during DJ(40). Plantar flexor strength increased for the KE group (d = 0.72-1.00) but not for the KF group. Negative transfer across jumps is consistent with the principle of training specificity. Basketball players interested to perform fast rebounds in their training should avoid plyometric jumps with large knee flexions and long contact times.
+
+DECISIÓN: [  ] INCLUIR  [  ] EXCLUIR  [  ] DUDOSO
+JUSTIFICACIÓN:
+
+
+═══════════════════════════════════════════════════════════════════════════
+
+ARTÍCULO 14 [Score: 23]
+---------------------------------------------------------------------------
+
+TÍTULO: Biomechanical measures of neuromuscular control and valgus loading of the knee predict anterior cruciate ligament injury risk in female athletes: A prospective study
+
+ABSTRACT:
+Background: Female athletes participating in high-risk sports suffer anterior cruciate ligament injury at a 4- to 6-fold greater rate than do male athletes. Hypothesis: Prescreened female athletes with subsequent anterior cruciate ligament injury will demonstrate decreased neuromuscular control and increased valgus joint loading, predicting anterior cruciate ligament injury risk. Study Design: Cohort study; Level of evidence, 2. Methods: There were 205 female athletes in the high-risk sports of soccer, basketball, and Volleyball prospectively measured for neuromuscular control using 3-dimensional kinematics (joint angles) and joint loads using kinetics (joint moments) during a jump-landing task. Analysis of variance as well as linear and logistic regression were used to isolate predictors of risk in athletes who subsequently ruptured the anterior cruciate ligament. Results: Nine athletes had a confirmed anterior cruciate ligament rupture; these 9 had significantly different knee posture and loading compared to the 196 who did not have anterior cruciate ligament rupture. Knee abduction angle (P < .05) at landing was 8^0 greater in anterior cruciate ligament-injured than in uninjured athletes. Anterior cruciate ligament-injured athletes had a 2.5 times greater knee abduction moment (P < .001) and 20% higher ground reaction force (P < .05), whereas stance time was 16% shorter; hence, increased motion, force, and moments occurred more quickly. Knee abduction moment predicted anterior cruciate ligament injury status with 73% specificity and 78% sensitivity; dynamic valgus measures showed a predictive r2 of 0.88. Conclusion: Knee motion and knee loading during a landing task are predictors of anterior cruciate ligament injury risk in female athletes. Clinical Relevance: Female athletes with increased dynamic valgus and high abduction loads are at increased risk of anterior cruciate ligament injury. The methods developed may be used to monitor neuromuscular control of the knee joint and may help develop simpler measures of neuromuscular control that can be used to direct female athletes to more effective, targeted interventions. (c) 2005 American Orthopaedic Society for Sports Medicine.
+
+DECISIÓN: [  ] INCLUIR  [  ] EXCLUIR  [  ] DUDOSO
+JUSTIFICACIÓN:
+
+
+═══════════════════════════════════════════════════════════════════════════
+
+ARTÍCULO 15 [Score: 23]
+---------------------------------------------------------------------------
+
+TÍTULO: Lower body stiffness and muscle activity differences between female dancers and basketball players during drop jumps
+
+ABSTRACT:
+Background: Anterior cruciate ligament (ACL) injuries often occur during landing, with female athletes at higher injury risk than male athletes. Interestingly, female dancers have lower ACL injury rates than do female athletes in general. Hypothesis: Female dancers will have earlier and greater lower extremity muscle activity and higher sagittal knee joint and leg stiffness than will female basketball players. Study Design: Cross-sectional group comparison. Methods: Fifty-five healthy female athletes (35 dancers, 20 basketball players) performed 5 double-leg drop jumps from a 45-cm box. Surface electromyography (onsets and amplitudes; prelanding and postlanding) was recorded from the lateral gastrocnemius, medial and lateral hamstrings, lateral quadriceps muscles with a 3-dimensional electromagnetic tracking system, and forceplates recording biomechanics (leg spring stiffness and knee joint stiffness). Results: Compared with basketball players, dancers had greater leg spring stiffness (P = 0.047) but similar knee joint stiffness (P = 0.44). Although no significant differences were observed in overall muscle onset times (P = 0.22) or activation amplitudes (prelanding, P = 0.60; postlanding, P = 0.78), small to moderate effect sizes (ESs) suggest trends in dancers toward earlier (ES = 0.53) and higher medial hamstrings activation pre- (ES = 0.55) and post- (ES = 0.41) landing and lower lateral quadriceps (ES = 0.30) and higher gastrocnemius (ES = 0.33) postlanding muscle activation. Conclusions: In dancers, the higher leg spring stiffness and trends toward higher hamstrings prelanding and postlanding, as well as lower quadriceps and higher gastrocnemius activation postlanding with similar knee joint stiffness, indicate lower extremity neuromechanical differences across other joints. Clinical Relevance: Female dancers may have lower extremity neuromechanics that are different from those of basketball players during drop jumps. If dancers use ACL-protective strategies during activity, then their training routines should be further investigated to improve ACL injury prevention programs. (c) 2011 The Author(s).
+
+DECISIÓN: [  ] INCLUIR  [  ] EXCLUIR  [  ] DUDOSO
+JUSTIFICACIÓN:
+
+
+═══════════════════════════════════════════════════════════════════════════
+
+ARTÍCULO 16 [Score: 23]
+---------------------------------------------------------------------------
+
+TÍTULO: Neuromuscular Adaptations and Enhancement of Physical Performance in Female Basketball Players After 8 Weeks of Plyometric Training
+
+ABSTRACT:
+The aim of this study was to examine the effects of an 8-week in-season plyometric training (PT) program on the physical performance and neuromuscular adaptations of female basketball players. Twenty-seven elite female basketball players (aged 21.0 +/- 2.6 years) were assigned between an experimental group (n = 15) who substituted a part of their usual training with biweekly PT, and a control group (n = 12) who maintained their standard basketball training. Analyses of variance and co-variance assessed changes in 10, 20, and 30 m sprint times, ability to change direction (T-test) and jumping ability [squat jump (SJ) and countermovement jump (CMJ)] with electromyographic assessment of the vastus lateralis, vastus medialis, and rectus femoris muscles during jumping and meassurement of the isokinetic strength of the knee muscles. After 8 weeks of the plyometric program the experimental group enhanced change of direction performance ( = -3.90%, d = 0.67) and showed a greater thigh cross sectional area ( = 9.89%, d = 0.95) relative to controls. Neural adaptations included significant improvements of EMG parameters for the vastus medialis muscle during Squat Jumping ( = 109.3%, d = 0.59). However, trends to improvements of sprinting times and jumping performances did not reach statistical significance. In addition, there were no gains in the peak torque and the average power of the quadriceps and hamstring muscles at either slow or moderate test speeds. We conclude that 8-weeks of PT (72-126 jumps) was insufficient to improve many of the variables associated with basketball performance in our subject-group. Further studies of female basketball players, extending the program period and increasing the intensity and speed of jumps are recommended in the search for more significant results.
+
+DECISIÓN: [  ] INCLUIR  [  ] EXCLUIR  [  ] DUDOSO
+JUSTIFICACIÓN:
+
+
+═══════════════════════════════════════════════════════════════════════════
+
+ARTÍCULO 17 [Score: 23]
+---------------------------------------------------------------------------
+
+TÍTULO: Establishing Phase Definitions for Jump and Drop Landings and an Exploratory Assessment of Performance-Related Metrics to Monitor During Testing
+
+ABSTRACT:
+Harry, JR, Simms, A, and Hite, M. Establishing phase definitions for jump and drop landings and an exploratory assessment of performance-related metrics to monitor during testing. J Strength Cond Res 38(2): e62-e71, 2024-Landing is a common task performed in research, physical training, and competitive sporting scenarios. However, few have attempted to explore landing mechanics beyond its hypothesized link to injury potential, which ignores the key performance qualities that contribute to performance, or how quickly a landing can be completed. This is because a lack of (a) established landing phases from which important performance and injury risk metrics can be extracted and (b) metrics known to have a correlation with performance. As such, this article had 2 purposes. The first purpose was to use force platform data to identify easily extractable and understandable landing phases that contain metrics linked to both task performance and overuse injury potential. The second purpose was to explore performance-related metrics to monitor during testing. Both purposes were pursued using force platform data for the landing portion of 270 jump-landing trials performed by a sample of 14 NCAA Division 1 men's basketball players (1.98 +/- 0.07 m; 94.73 +/- 8.01 kg). The proposed phases can separate both jump-landing and drop-landing tasks into loading, attenuation, and control phases that consider the way vertical ground reaction force (GRF) is purposefully manipulated by the athlete, which current phase definitions fail to consider. For the second purpose, Pearson's correlation coefficients, the corresponding statistical probabilities ( = 0.05), and a standardized strength interpretation scale for correlation coefficients (0 < trivial <= 0.1 < small <= 0.3 < moderate <= 0.5 < large <= 0.7 < very large) were used for both the group average (i.e., all individual averages pooled together) and individual data (i.e., each individual's trials pooled together). Results revealed that landing time, attenuation phase time, average vertical GRF during landing, average vertical GRF during the attenuation phase, average vertical GRF during the control phase, vertical GRF attenuation rate, and the amortization GRF (i.e., GRF at zero velocity) significantly correlated with landing performance, defined as the ratio of landing height and landing time ( R >= +/- 0.58; p < 0.05), such that favorable changes in those metrics were associated with better performance. This work provides practitioners with 2 abilities. First, practitioners currently assess jump capacity using jump-landing tests (e.g., countermovement jump) with an analysis strategy that makes use of landing data. Second, this work provides preliminary data to guide others when initially exploring landing test results before identifying metrics chosen for their own analysis.
+
+DECISIÓN: [  ] INCLUIR  [  ] EXCLUIR  [  ] DUDOSO
+JUSTIFICACIÓN:
+
+
+═══════════════════════════════════════════════════════════════════════════
+
+ARTÍCULO 18 [Score: 23]
+---------------------------------------------------------------------------
+
+TÍTULO: Leveraging Machine Learning to Predict National Basketball Association Player Injuries
+
+ABSTRACT:
+In the high-intensity world of the National Basketball Association(NBA), injuries are a pervasive and complex issue that significantly impacts team dynamics, player careers, and organizational strategies. NBA players face a variety of injuries, including muscle strains, ligament tears, bone fractures, sprains, and tendonitis, among others. Factors contributing to injury risk encompass a wide range of variables, including player physical characteristics, biomechanics, conditioning, fatigue, playing style, and history of previous injuries. Height, weight, wingspan, agility, sprint speed, and body fat percentage, which are the focus features of this study, can play pivotal roles in injury susceptibility.To address the multifaceted challenge of predicting injuries among NBA players based on various features, this project employs a range of machine learning models. Random Forest is utilized for its ability to handle high-dimensional data and capture complex relationships, K-Nearest Neighbors (KNN) is applied for its instance-based learning that can classify players based on similar attributes, and Gradient Boosting is used to iteratively improve the model's predictions by focusing on the errors of previous iterations. These algorithms provide a robust framework for analyzing player data, enhancing the accuracy of injury predictions, and ultimately aiding in injury prevention and optimizing player performance. These models were evaluated using multiple metrics: Accuracy, F1 score, recall, and precision. Random Forest achieved the highest accuracy at 92.47%, followed by Gradient Boosting at 91.94%, and KNN at 88.17%.By analyzing historical injury data alongside these features, we aim to illuminate the complex interplay between player characteristics and injury risk and estimate injury probabilities. Through this approach, we provide valuable insight into injury prediction for NBA organizations, enhancing injury prevention and optimizing player performance. (c) 2024 IEEE.
+
+DECISIÓN: [  ] INCLUIR  [  ] EXCLUIR  [  ] DUDOSO
+JUSTIFICACIÓN:
+
+
+═══════════════════════════════════════════════════════════════════════════
+
+ARTÍCULO 19 [Score: 22]
+---------------------------------------------------------------------------
+
+TÍTULO: Enhancing Performance and Reducing Injury Risk: Analyzing Basketball Players' Jumping Landing Form through Image Processing and Support Vector Machine Algorithm
+
+ABSTRACT:
+Basketball involves frequent direction changes, quick acceleration, and big jumps, which increase the risk of landing-related injuries. Ankle sprains and knee injuries, such as ACL tears, are common among basketball players. Thus, we developed an analytical system to assess a basketball player's jump-landing performance with reduced risks of injuries. The system adopted an image processing algorithm, specifically Support Vector Machine and Image Processing techniques, to evaluate jumping landing techniques. The system was implemented using HTML, CSS, PHP, and JavaScript, providing real-time video feedback and evaluation reports. The accuracy of the system was validated through the expertise of a basketball coach. Data was collected using a Kinect sensor and a laptop webcam, and specialized software processed the data to extract relevant features. The system's performance was compared with assessments by coaches, and the collected data and analysis results were stored. The developed system accurately identified ideal jump landing techniques by assessing joint angles and key components of the landing. The analysis result showed strong correlations between evaluations and reference postures. The system can be used to reduce the risk of injuries and improve player performance in basketball. The study's findings provide promising implications for player safety and performance enhancement. (c) 2024 IEEE.
+
+DECISIÓN: [  ] INCLUIR  [  ] EXCLUIR  [  ] DUDOSO
+JUSTIFICACIÓN:
+
+
+═══════════════════════════════════════════════════════════════════════════
+
+ARTÍCULO 20 [Score: 22]
+---------------------------------------------------------------------------
+
+TÍTULO: Relationship between internal and external load metrics in professional male basketball players
+
+ABSTRACT:
+Quantifying both external and internal training loads that athletes are exposed to during training sessions is often recommended to assess multifactorial sport-specific demands. Thus, the purpose of the present study was to determine the relationship between a widely used subjective marker of internal load (rate of perceived exertion - RPE) and external load variables obtained from an innovative inertial measurement unit (IMU) device within a cohort of professional male basketball players. Twenty-one athletes competing in the first-and second-tier national basketball leagues in Europe wore an IMU device (i.e., VertTM) during their regular practice session and reported an RPE score (Borg CR-10 scale) immediately post-practice. The findings of this study reveal the presence of a strong significant relationship (r = 0.714) between Stress and RPE. However, weak non-significant relationships (r = 0.198-0.287) were observed between RPE and all jump-related metrics (Jumps, Jumps 15+, Jumps 20+, Average Jump Height) as well as Active Minutes (r = 0.330), indicating that an increase in internal load is more dependent on the type of activity that players perform rather than the duration of the practice session. Overall, these findings may help sports scientists and strength and conditioning practitioners detect changes in training load throughout a competitive season in male basketball players and ultimately improve the acute and chronic training-adaptation monitoring process. Keywords: Performance analysis of sport, Monitoring, Jump, Stress, Training. (c) 2023 University of Alicante
+
+DECISIÓN: [  ] INCLUIR  [  ] EXCLUIR  [  ] DUDOSO
+JUSTIFICACIÓN:
+
+
+═══════════════════════════════════════════════════════════════════════════
+
+ARTÍCULO 21 [Score: 22]
+---------------------------------------------------------------------------
+
+TÍTULO: Neuromuscular training improves performance and lower-extremity biomechanics in female athletes
+
+ABSTRACT:
+The purpose of this study was to examine the effects of a comprehensive neuromuscular training program on measures of performance and lower-extremity movement biomechanics in female athletes. The hypothesis was that significant improvements in measures of performance would be demonstrated concomitant with improved biomechanical measures related to anterior cruciate ligament injury risk. Forty-one female basketball, soccer, and Volleyball players (age, 15.3 +/- 0.9 years; weight, 64.8 +/- 9.96 kg; height, 171.2 +/- 7.21 cm) underwent 6 weeks of training that included 4 main components (plyometric and movement, core strengthening and balance, resistance training, and speed training). Twelve age-, height-, and weight-matched controls underwent the same testing protocol twice 6 weeks apart. Trained athletes demonstrated increased predicted 1 repetition maximum squat (92%) and bench press (20%). Right and left single-leg hop distance increased 10.39 cm and 8.53 cm, respectively, and vertical jump also increased from 39.9 +/- 0.9 cm to 43.2 +/- 1.1 cm with training. Speed in a 9.1-m sprint improved from 1.80 +/- 0.02 seconds to 1.73 +/- 0.01 seconds. Pre- and posttest 3-dimensional motion analysis demonstrated increased knee flexion-extension range of motion during the landing phase of a vertical jump (right, 71.9 +/- 1.4^0 to 76.9 +/- 1.4^0; left, 71.3 +/- 1.5^0 to 77.3 +/- 1.4^0). Training decreased knee valgus (28%) and varus (38%) torques. Control subjects did not demonstrate significant alterations during the 6-week interval. The results of this study support the hypothesis that the combination of multiple-injury prevention-training components into a comprehensive program improves measures of performance and movement biomechanics. (c) 2005 National Strength & Conditioning Association.
+
+DECISIÓN: [  ] INCLUIR  [  ] EXCLUIR  [  ] DUDOSO
+JUSTIFICACIÓN:
+
+
+═══════════════════════════════════════════════════════════════════════════
+
+ARTÍCULO 22 [Score: 22]
+---------------------------------------------------------------------------
+
+TÍTULO: Sport-specific biomechanical responses to an ACL injury prevention programme: A randomised controlled trial
+
+ABSTRACT:
+Anterior cruciate ligament (ACL) injury prevention programmes have not been as successful at reducing injury rates in women's basketball as in soccer. This randomised controlled trial (ClinicalTrials.gov #NCT02530333) compared biomechanical adaptations in basketball and soccer players during jump-landing activities after an ACL injury prevention programme. Eighty-seven athletes were cluster randomised into intervention (6-week programme) and control groups. Three-dimensional biomechanical analyses of drop vertical jump (DVJ), double- (SAG-DL) and single-leg (SAG-SL) sagittal, and double- (FRONT-DL) and single-leg (FRONT-SL) frontal plane jump landing tasks were tested before and after the intervention. Peak angles, excursions, and joint moments were analysed using two-way MANCOVAs of post-test scores while controlling for pre-test scores. During SAG-SL the basketball intervention group exhibited increased peak knee abduction angles (p = .004) and excursions (p = .003) compared to the basketball control group (p = .01) and soccer intervention group (p = .01). During FRONT-SL, the basketball intervention group exhibited greater knee flexion excursion after training than the control group (p = .01), but not the soccer intervention group (p = .11). Although women's soccer players exhibit greater improvements in knee abduction kinematics than basketball players, these athletes largely exhibit similar biomechanical adaptations to ACL injury prevention programmes. (c) 2018, (c) 2018 Informa UK Limited, trading as Taylor & Francis Group.
+
+DECISIÓN: [  ] INCLUIR  [  ] EXCLUIR  [  ] DUDOSO
+JUSTIFICACIÓN:
+
+
+═══════════════════════════════════════════════════════════════════════════
+
+ARTÍCULO 23 [Score: 22]
+---------------------------------------------------------------------------
+
+TÍTULO: Effects of Plyometric Vs. Combined Plyometric Training on Vertical Jump Biomechanics in Female Basketball Players
+
+ABSTRACT:
+The purpose of this study was to assess and compare the effects of plyometric training and combined training programs on vertical jump kinematics and kinetics of female basketball players. Thirty-six female basketball players were included in the study and further divided into three groups: plyometric training, n = 11; combined training n =13; and a control group, n =12. Combined training comprised full squat exercise with low resistance (50-65% 1RM) and low volume (3-6 repetitions/set) combined with repeated jumps. Plyometric training included drop jumps and repeated jumps. Both training methods showed a moderate increase in jump performance, although combined training achieved substantially higher values than plyometric training alone. After plyometric training, the vertical velocity and displacement of the center of mass of the countermovement jump increased, while force variables decreased. Combined training increased power, vertical velocity and displacement of the center of mass, but force variables remained unchanged. Both training methods improved jump height, velocity and displacement of the center of mass. Combined training maintained force measures while plyometric training decreased them. These results indicate that combined training might provide better outcomes on jump performance than plyometric training alone. It also appears important to measure biomechanical variables to appropriately interpret the effects of different training methods.
+
+DECISIÓN: [  ] INCLUIR  [  ] EXCLUIR  [  ] DUDOSO
+JUSTIFICACIÓN:
+
+
+═══════════════════════════════════════════════════════════════════════════
+
+ARTÍCULO 24 [Score: 22]
+---------------------------------------------------------------------------
+
+TÍTULO: Evaluating the Spectrum of Cognitive-Motor Relationships During Dual-Task Jump Landing
+
+ABSTRACT:
+Cognitive function plays a role in understanding noncontact anterior cruciate ligament injuries, but the research into how cognitive function influences sport-specific movements is underdeveloped. The purpose of this study was to determine how various cognitive tasks influenced dual-task jump-landing performance along with how individuals' baseline cognitive ability mediated these relationships. Forty female recreational soccer and basketball players completed baseline cognitive function assessments and dual-task jump landings. The baseline cognitive assessments quantified individual processing speed, multitasking, attentional control, and primary memory ability. Dual-task conditions for the jump landing included unanticipated and anticipated jump performance, with and without concurrent working memory and captured visual attention tasks. Knee kinematics and kinetics were acquired through motion capture and ground reaction force data. Jumping conditions that directed visual attention away from the landing, whether anticipated or unanticipated, were associated with decreased peak knee flexion angle (P < .001). No interactions between cognitive function measures and jump-landing conditions were observed for any of the biomechanical variables, suggesting that injury-relevant cognitive-motor relationships may be specific to secondary task demands and movement requirements. This work provides insight into group- and subject-specific effects of established anticipatory and novel working memory dual-task paradigms on the neuromuscular control of a sport-specific movement.
+
+DECISIÓN: [  ] INCLUIR  [  ] EXCLUIR  [  ] DUDOSO
+JUSTIFICACIÓN:
+
+
+═══════════════════════════════════════════════════════════════════════════
+
+ARTÍCULO 25 [Score: 22]
+---------------------------------------------------------------------------
+
+TÍTULO: Kinetic and kinematic differences between first and second landings of a drop vertical jump task: Implications for injury risk assessments?
+
+ABSTRACT:
+Background: Though the first landing of drop vertical jump task is commonly used to assess biomechanical performance measures that are associatedwith anterior cruciate ligament injury risk in athletes, the implications of the second landing in this task have largely been ignored.We examined the first and second landings of a drop vertical jump for differences in kinetic and kinematic behaviors at the hip and knee. Methods: A cohort of 239 adolescent female basketball athletes (age = 13.6 (1.6) years) completed drop vertical jump tasks froman initial height of 31 cm. A three dimensional motion capture systemrecorded positional data while dual force platforms recorded ground reaction forces for each trial. Findings: The first landing demonstrated greater hip adduction angle, knee abduction angle, and knee abduction moment than the second landing (P-values b 0.028). The second landing demonstrated smaller flexion angles and moments at the hip and knee than the first landing (P-values b 0.035). The second landing also demonstrated greater side-to-side asymmetry in hip and knee kinematics and kinetics for both the frontal and sagittal planes (P-values b 0.044). Interpretation: The results have important implications for the future use of the drop vertical jump as an assessment tool for anterior cruciate ligament injury risk behaviors in adolescent female athletes. The second landingmay be a more rigorous task and provides a superior tool to evaluate sagittal plane risk factors than the first landing, which may be better suited to evaluate frontal plane risk factors. (c) 2013 Elsevier Ltd. All rights reserved.
+
+DECISIÓN: [  ] INCLUIR  [  ] EXCLUIR  [  ] DUDOSO
+JUSTIFICACIÓN:
+
+
+═══════════════════════════════════════════════════════════════════════════
+
+ARTÍCULO 26 [Score: 22]
+---------------------------------------------------------------------------
+
+TÍTULO: Effect of Rearfoot Strikes on the Hip and Knee Rotational Kinetic Chain During the Early Phase of Cutting in Female Athletes
+
+ABSTRACT:
+Background Biomechanical factors affecting horizontal-plane hip and knee kinetic chain and anterior cruciate ligament (ACL) injury risk during cutting maneuvers remain unclear. This study aimed to examine whether different foot strike patterns alter horizontal-plane hip and knee kinetics and kinematics during a cutting maneuver in female athletes and clarify the individual force contribution for producing high-risk hip and knee loadings. Twenty-five healthy female athletes performed a 60 degrees cutting task with forefoot and rearfoot first strike conditions. Horizontal-plane hip and knee moment components, angles, and angular velocities were calculated using synchronized data of the marker positions on the body landmarks and ground reaction forces (GRFs) during the task. The one-dimensional statistical parametric mapping paired t test was used to identify the significant difference in kinetic and kinematic time-series data between foot strike conditions. Results In the rearfoot strike condition, large hip and knee internal rotation loadings were produced during the first 5% of stance due to the application of GRFs, causing a significantly larger hip internal rotation excursion than that of the forefoot strike condition. Dissimilarly, neither initial hip internal rotation displacement nor knee internal rotation GRF loadings were observed in the forefoot strike condition. Conclusions Rearfoot strike during cutting appears to increase noncontact ACL injury risk as the GRF tends to produce combined hip and knee internal rotation moments and the high-risk lower limb configuration. Conversely, forefoot strike during cutting appears to be an ACL-protective strategy that does not tend to produce the ACL-harmful joint loadings and lower extremity configurations. Thus, improving foot strike patterns during cutting should be incorporated in ACL injury prevention programs.
+
+DECISIÓN: [  ] INCLUIR  [  ] EXCLUIR  [  ] DUDOSO
+JUSTIFICACIÓN:
+
+
+═══════════════════════════════════════════════════════════════════════════
+
+ARTÍCULO 27 [Score: 22]
+---------------------------------------------------------------------------
+
+TÍTULO: Athlete Monitoring and Much More at the Virtual 26th Annual Meeting of the European College of Sport Science
+
+ABSTRACT:
+The outstanding feature of this virtual conference is the ability to view all presentations at your convenience and pace. The Wow! Factor: the four best presentations. Accessing Abstracts and Videos: links to the conference program and registration. Acute Effects: beat the heat; mental fatigue; ischemic preconditioning; running style; warm-up; post-activation potentiation; foam rolling and stretching; cold-water immersion, foam rolling and a supplement for recovery. Injury Risk: genes, training attention, and biomechanical screening for ACL; genes for Achilles tendon; EMG biofeedback and shoulder; prevalence and risk factors in ballet dancers, soccer, American football, and rugby; dementia. Injury Recovery: jumper's knee; Achilles tendon. Monitoring: an expert's commentary; heart-rate variability; blood and psychometric markers; inconsistent evidence; machine learning; GPS in soccer; subjective and blood markers in soccer; risk scores in American football; survey of coaches. Nutrition: strategies for endurance and sprint events; chronic effects of antihistamines, resveratrol, metformin, cannabidiol, and carbohydrate; acute effects of delayed carbohydrate, Spirulina, menthol, beetroot juice, and caffeine. Performance Analysis: passing in football; pacing in running, speed skating and cross-country skiing; running in soccer; biomechanics of swimming; Vaporfly shoes for running; switch transitions in canoe slalom; stroke intention in tennis; 16 movement analyses; 14 competition analyses; 11 correlates of performance. Talent Identification and Development: various factors and maximum mean power in elite cycling; half-game rule in youth rugby; female vs male coaches in female basketball and football. Tests and Technology: sampling variation at ECSS; strength-endurance profiles; wearables for running gait; shoe-cleat position for cyclists; Takei jump meter; critical speed for swimmers; seven industry-sponsored sessions; 15 miscellaneous items. Training: sprinting; blood-flow restriction; heat + cooling; heat + resistance; plyometric vs isometric; flywheel resistance; elastic bands; strength; squat and/or deadlift; periodized; compression stockings; hypoxia +/- nitrate; skill feedback; mindfulness; decision reinvestment; feedback theory-related; Covid. ABSTRACT FROM AUTHOR
+
+DECISIÓN: [  ] INCLUIR  [  ] EXCLUIR  [  ] DUDOSO
+JUSTIFICACIÓN:
+
+
+═══════════════════════════════════════════════════════════════════════════
+
+ARTÍCULO 28 [Score: 22]
+---------------------------------------------------------------------------
+
+TÍTULO: A Framework for Biomechanical Analysis of Jump Landings for Injury Risk Assessment
+
+ABSTRACT:
+Competitive sports require rapid and intense movements, such as jump landings, making athletes susceptible to injuries due to altered neuromuscular control and joint mechanics. Biomechanical features during landings are associated with injury risk, emphasizing proper movement and postural stability. Computer vision techniques offer a time-efficient, noninvasive, and unbiased method to assess jump-landings and identify injury risks. This study proposes a video analysis framework to evaluate jump landing biomechanics in athletes to determine irregular movements and incorrect postures. It provides advice and recommendations to coaches for injury prediction and training improvements. The proposed framework is tested using countermovement jump videos of 17 NCAA Division I female basketball athletes. The results indicated a low Mean Absolute Error (0.97), high correlation (0.89), high average accuracy (98.31%) and F1 score (0.98), signifying the framework's reliability in identifying injury risk. (c) 2023 IEEE.
+
+DECISIÓN: [  ] INCLUIR  [  ] EXCLUIR  [  ] DUDOSO
+JUSTIFICACIÓN:
+
+
+═══════════════════════════════════════════════════════════════════════════
+
+ARTÍCULO 29 [Score: 22]
+---------------------------------------------------------------------------
+
+TÍTULO: Predicting ankle and knee sagittal kinematics and kinetics using an ankle-mounted inertial sensor
+
+ABSTRACT:
+The purpose of this study was to develop a machine learning model to reconstruct time series kinematic and kinetic profiles of the ankle and knee joint across six different tasks using an ankle-mounted IMU. Four male collegiate basketball players performed repeated tasks, including walking, jogging, running, sidestep cutting, max-height jumping, and stop-jumping, resulting in a total of 102 movements. Ankle and knee flexion-extension angles and moments were estimated using motion capture and inverse dynamics and considered 'actual data' for the purpose of model fitting. Synchronous acceleration and angular velocity data were collected from right ankle-mounted IMUs. A time-series feature extraction model was used to determine a set of features used as input to a random forest regression model to predict the ankle and knee kinematics and kinetics. Five-fold cross-validation was performed to verify the model accuracy, and statistical parametric mapping was used to determine the difference between the predicted and experimental time series. The random forest regression model predicted the time-series profiles of the ankle and knee flexion-extension angles and moments with high accuracy (Kinematics: R2 ranged from 0.782 to 0.962, RMSE ranged from 2.19^0 to 11.58^0; Kinetics: R2 ranged from 0.711 to 0.966, RMSE ranged from 0.10 Nm/kg to 0.41 Nm/kg). There were differences between predicted and actual time series for the knee flexion-extension moment during stop-jumping and walking. An appropriately trained feature-based regression model can predict time series knee and ankle joint angles and moments across a wide range of tasks using a single ankle-mounted IMU.
+
+DECISIÓN: [  ] INCLUIR  [  ] EXCLUIR  [  ] DUDOSO
+JUSTIFICACIÓN:
+
+
+═══════════════════════════════════════════════════════════════════════════
+
+ARTÍCULO 30 [Score: 22]
+---------------------------------------------------------------------------
+
+TÍTULO: single-leg medial drop landing with trunk lean includes improper body mechanics related to anterior cruciate ligament injury risk: A comparison of body mechanics between successful trials and failed trials in the drop landing test among female basketball athletes
+
+ABSTRACT:
+BACKGROUND: Improper body mechanics during landing is a typical risk factor of anterior cruciate ligament injury. Drop landing test is used to evaluate landing mechanics by observing not only successful trials but also failed trials. Leaning of the trunk, which is frequently observed during failed trials, may lead to improper body mechanics related to anterior cruciate ligament injury. This study aimed to elucidate the mechanisms of landing with trunk lean that may underlie the risks of anterior cruciate ligament injury by comparing body mechanics between failed and successful trials. METHODS: Participants were 72 female basketball athletes. The athletic task was single-leg medial drop landing, and the body mechanics was recorded by a motion capture system and force plate. Participants fixed the landing pose for >=3 s in successful trials but failed to do so in failed trials. FINDINGS: Failed trials included the large lean of trunk. There were significant changes in thoracic and pelvic leans at initial contact in failed trials with medial trunk lean (p < 0.05). Kinematics and kinetics during the landing phase in failed trials were associated with the risks of anterior cruciate ligament injury. INTERPRETATION: These findings suggest that landing mechanics with trunk lean involves many biomechanical factors related to anterior cruciate ligament injury and demonstrates the inappropriate pose of trunk from the dropping phase. Exercise programs aimed at the landing manoeuver without trunk lean may contribute to reduce the risks of anterior cruciate ligament injury in female basketball athletes.
+
+DECISIÓN: [  ] INCLUIR  [  ] EXCLUIR  [  ] DUDOSO
+JUSTIFICACIÓN:
+
+
+═══════════════════════════════════════════════════════════════════════════
+
+ARTÍCULO 31 [Score: 21]
+---------------------------------------------------------------------------
+
+TÍTULO: Monitoring internal and external load management in female basketball: A narrative review
+
+ABSTRACT:
+Monitoring load management in female basketball is essential for optimizing performance and minimizing injury risks. This narrative review consolidates current practices and advancements in monitoring both internal and external loads among female basketball players. A comprehensive literature search was conducted across PubMed, Scopus, and Web of Science databases to identify research focusing on load management in female basketball. Methods utilized for monitoring internal loads include heart rate tracking, rate of perceived exertion (RPE), and biochemical markers, while external loads are assessed through GPS tracking, accelerometers, local positioning systems (LPS), and ultra-wideband (UWB) technology. Recent technological advancements, particularly the use of LPS and UWB systems, have significantly enhanced the precision and reliability of load monitoring, providing real-time, accurate data on player movement and performance. These systems complement traditional methods, offering valuable insights into the physical demands and well-being of athletes. Integrating both internal and external load monitoring is vital for developing tailored training programs that optimize player performance and reduce injury risks. Future research should focus on standardizing protocols and exploring novel technologies to further enhance load management strategies in elite women's basketball. (c) 2025 ARD Asociaci'on Espa~nola.
+
+DECISIÓN: [  ] INCLUIR  [  ] EXCLUIR  [  ] DUDOSO
+JUSTIFICACIÓN:
+
+
+═══════════════════════════════════════════════════════════════════════════
+
+ARTÍCULO 32 [Score: 21]
+---------------------------------------------------------------------------
+
+TÍTULO: Investigating the stretch-shortening cycle fatigue response to a high-intensity stressful phase of training in collegiate men's basketball
+
+ABSTRACT:
+INTRODUCTION: While using force-plate derived measures of vertical jump performance, reflective of stretch-shortening-cycle (SSC) efficiency is common practice in sport science, there is limited evidence as to which tests and measures may be most sensitive toward neuromuscular fatigue. The aim of this study was to explore the SSC fatigue response to a one-week high-intensity fatiguing phase of training in National Collegiate Athletic Association (NCAA) Division-I basketball players. METHODS: The study timeline consisted of three weeks of baseline measures, one week of high-intensity training, and two weeks of follow-up testing. Countermovement jumps (CMJ) and 10-5 hop tests were performed at baseline, as well as at two time-points during, and three time-points following the fatiguing training period, allowing for performance-comparisons with baseline. RESULTS: Compared to the weekly training sum at baseline, during the high intensity training phase, athletes were exposed to very large increases in selected external load metrics (ES = 1.44-3.16), suggesting that athletes experienced fatigue acutely, as well as potential longer lasting reductions in performance. Vertical jump data suggested that in the CMJ, traditional metrics such as jump height, as well as metrics reflecting kinetic outputs and movement strategies, were sensitive to the stark increase in high-intensity training exposure. The 10-5 hop test suggested a fatigue-induced loss of tolerance to ground impact reflected by performance reductions in metrics related to jump height and reactive strength qualities. DISCUSSION: These findings emphasize that when monitoring neuromuscular fatigue, variables and assessments may not be looked at individually, but rather as part of a more global monitoring approach.
+
+DECISIÓN: [  ] INCLUIR  [  ] EXCLUIR  [  ] DUDOSO
+JUSTIFICACIÓN:
+
+
+═══════════════════════════════════════════════════════════════════════════
+
+ARTÍCULO 33 [Score: 21]
+---------------------------------------------------------------------------
+
+TÍTULO: Effect of Unanticipated Tasks on Side-Cutting Stability of Lower Extremity with Patellofemoral Pain Syndrome
+
+ABSTRACT:
+BACKGROUND: Patellofemoral pain syndrome (PFPS) is one of the most common causes of anterior knee pain encountered in the outpatient setting. The purpose of this study was to compare the lower limb biomechanical differences during anticipated and unanticipated side-cutting in athletes with PFPS. METHODS: Fifteen male basketball players diagnosed with PFPS were enrolled in the study. Participants executed both anticipated and unanticipated 45-degree side-cutting tasks. Motion analysis systems, force plates, and electromyography (EMG) were used to assess the lower limb joint angles, joint moments, joint stiffness, and patellofemoral joint contact forces. Analyzed biomechanical data were used to compare the differences between the two circumstances. RESULTS: Unanticipated side-cutting resulted in significantly increased ankle plantarflexion and dorsiflexion angles, knee abduction and internal rotation angles, and hip abduction angles, as well as heightened knee adduction moments. Additionally, patellofemoral joint contact forces and stress increased, while contact area decreased during unanticipated tasks. CONCLUSIONS: Unanticipated movement raises the demands for joint stability and neuromuscular control, increasing injury risks in athletes with PFPS. These findings have practical implications for developing targeted rehabilitation programs and injury prevention strategies.
+
+DECISIÓN: [  ] INCLUIR  [  ] EXCLUIR  [  ] DUDOSO
+JUSTIFICACIÓN:
+
+
+═══════════════════════════════════════════════════════════════════════════
+
+ARTÍCULO 34 [Score: 21]
+---------------------------------------------------------------------------
+
+TÍTULO: Effects of Bilateral and Unilateral Plyometric Training on Physical Performance in Male Postpubertal Basketball Players
+
+ABSTRACT:
+PURPOSE: The aim of this study was to analyze the effects of bilateral and unilateral plyometric-training (PT) programs on jumping, sprinting, and change-of-direction (COD) ability in male postpubertal basketball players. METHODS: Forty-three young male basketball players (14.2 [1.2] y), from 4 squads belonging to an elite basketball club, were randomly assigned to 1 of 3 groups: (1) bilateral PT group (BG), (2) unilateral PT group (UG), and (3) control group (CG). The experimental groups followed a PT program twice weekly for 6 weeks, with BG and UG performing 2- and 1-legged jumps, respectively. Both groups completed the same number of vertical, horizontal, cyclic, and acyclic jumps. Pretraining and posttraining measurements included (1) countermovement jump (CMJ), (2) unilateral CMJ (CMJL and CMJR), (3) horizontal jump (HJ), (4) unilateral HJ (HJL and HJR), (5) straight-line sprint in 20 m (T20), and (6) V-Cut COD test (V-Cut). RESULTS: CMJ, CMJL, and CMJR were significantly improved by BG and UG (P < .001), while CG did not change. Both the BG and the UG improved their performance significantly (P < .01) in HJL and HJR, but only BG significantly increased (P < .05) HJ and showed significantly greater improvements than CG. Furthermore, only BG improved V-Cut performance (P = .03). Neither group increased T20. CG did not improve in any tests. CONCLUSIONS: BG enhances single-leg and double-leg jump performance in vertical and horizontal directions, as well as COD ability. In contrast, an equivalent volume of unilateral PT only improves vertical jumps and unilateral HJs.
+
+DECISIÓN: [  ] INCLUIR  [  ] EXCLUIR  [  ] DUDOSO
+JUSTIFICACIÓN:
+
+
+═══════════════════════════════════════════════════════════════════════════
+
+ARTÍCULO 35 [Score: 21]
+---------------------------------------------------------------------------
+
+TÍTULO: Effects of Plyometric Training Volume on Physical Performance in Youth Basketball Players
+
+ABSTRACT:
+Aztarain-Cardiel, K, Garatachea, N, and Pareja-Blanco, F. Effects of plyometric training volume on physical performance in youth basketball players. J Strength Cond Res 38(7): 1275-1279, 2024-The aim of this study was to analyze the effects of different plyometric training volumes on jumping, sprinting, and change-of-direction performances in youth basketball players. Thirty-one young male basketball players (age: 15.1 +/- 1.8 years) from 4 squads belonging to an elite basketball club were randomly assigned to 1 of 3 groups: (a) low-volume (LV) plyometric training, (b) high-volume (HV) plyometric training, and (c) control group (CG). The subjects followed a plyometric training program twice a week for 6 weeks, differing in the training volume controlled through the number of jumps per session. Both experimental groups performed 8 repetitions in each set of bilateral vertical jumps with free arms, but HV completed twice the training volume of LV (98.7 vs. 49.3 jumps per session). Pretraining and Posttraining measurements included the following: (a) squat jump (SJ); (b) countermovement jump (CMJ); (c) horizontal jump (HJ); (d) straight-line sprint in 20 m (Sprint); and (e) V-Cut change-of-direction test (V-Cut). The LV and HV groups showed similar increases in vertical jump performance. The LV group significantly increased its performance in SJ, CMJ, and HJ (p < 0.001-0.05), whereas the HV group showed significant improvements only in SJ and CMJ (p < 0.001). Furthermore, neither group increased their sprint or change of direction performance. Control group did not improve in any performance variable analyzed. Therefore, the LV and HV plyometric training programs produce similar benefits on jump performance variables, but LV is more repetition-efficient than HV in young basketball players. This supports the statement that there is a nonlinear relationship between training volume and performance improvements.
+
+DECISIÓN: [  ] INCLUIR  [  ] EXCLUIR  [  ] DUDOSO
+JUSTIFICACIÓN:
+
+
+═══════════════════════════════════════════════════════════════════════════
+
+ARTÍCULO 36 [Score: 21]
+---------------------------------------------------------------------------
+
+TÍTULO: Descriptive and Kinetic Analysis of Two Different Vertical Jump Tests Among Youth and Adolescent Male Basketball Athletes Using a Supervised Machine Learning Approach
+
+ABSTRACT:
+Gillett, J, De Witt, J, Stahl, CA, Martinez, D, and Dawes, JJ. Descriptive and kinetic analysis of two different vertical jump tests among youth and adolescent male basketball athletes using a supervised machine learning approach. J Strength Cond Res 35(10): 2762-2768, 2021-The countermovement jump (CMJ) is a functional movement in basketball and is also frequently used as an assessment of lower-body power. The CMJ can be performed in a variety of manners, and multiple variables can be extracted, and calculated, from the ground reaction force (GRF) time curve. The purpose of this article is to present kinematic and kinetic data collected from adolescent male basketball players during performance of the CMJ with hands on hips (HOH) or with an arm swing while reaching overhead to a target (i.e., vertical jump reach [VJR]). This study also sought to determine the effectiveness of a machine learning algorithm to identify the most important features that relate to jump height. Bilateral GRF data were collected on 89 right-handed male basketball athletes (age: 13.19 +/- 0.72 year old, mass: 60.44 +/- 13.35 kg, standing reach height: 228.49 +/- 16.79 cm) using force platforms (Forcedecks, Vald Performance, Newstead, Queensland, Australia) and their associated software. Fifty-six bilateral kinematic and kinetic variables from each condition were analyzed using supervised machine learning to identify the top 10 important features to predict jump height in each condition, and to predict VJR height using HOH data. Vertical center of mass flight height was greater during VJR trials than during HOH trials (38.9 +/- 6.8 cm vs. 32.6 +/- 5.5 cm, respectively). The only common predictor variables between the conditions were concentric impulse and peak power. HOH jump data were able to predict VJR height with a mean error of 7.13 cm. These data suggest that important force platform data relating to jump height differ depending on test condition, and that data from CMJ performed with HOH, particularly peak power, concentric impulse, and concentric rate of power development, can be used to predict jump height during functional performance.
+
+DECISIÓN: [  ] INCLUIR  [  ] EXCLUIR  [  ] DUDOSO
+JUSTIFICACIÓN:
+
+
+═══════════════════════════════════════════════════════════════════════════
+
+ARTÍCULO 37 [Score: 21]
+---------------------------------------------------------------------------
+
+TÍTULO: Artificial Intelligence and Machine Learning-Based Data Analytics for Sports: General Overview and NBA Case Study
+
+ABSTRACT:
+Artificial intelligence and machine learning are two of the most groundbreaking and disruptive computing technologies in today's digital world. Recent developments in these fields, such as deep learning, reinforcement learning, and others, are having a profound impact in many domains, including sports. On the other hand, data analytics represents a new paradigm for processing and analyzing the massive amount of data on sports that can be obtained today through cameras, sensors, GPS, wearables, and other devices. Combining these three technologies is revolutionizing the way we approach sports, from analyzing player performance to developing new training methods, preventing injuries, optimizing game strategies, engaging spectators, and many others. The objective of this chapter is twofold: on the one hand, it provides a general overview about the historical evolution, uses, tools, and applications of artificial intelligence and machine learning-based data analytics to the world of sports in a comprehensive way; on the other hand, it presents a more detailed analysis of a case study-the world of NBA professional basketball. Several illustrative examples about the use of these technologies in sports are also presented. As these technologies continue to evolve, we can expect to see even more innovative applications of these fields in sports for the years to come. (c) The Author(s), under exclusive license to Springer Nature Switzerland AG 2025.
+
+DECISIÓN: [  ] INCLUIR  [  ] EXCLUIR  [  ] DUDOSO
+JUSTIFICACIÓN:
+
+
+═══════════════════════════════════════════════════════════════════════════
+
+ARTÍCULO 38 [Score: 21]
+---------------------------------------------------------------------------
+
+TÍTULO: Training load monitoring by position and task in professional men's basketball; [Monitorizaci'On de la carga de entrenamiento por posici'On y tareas en baloncesto profesional masculino]
+
+ABSTRACT:
+The aim of this study was to analyze the training load of the different tasks of a professional basketball team, based on the tasks and player positions. A total of 10 professional basketball players participated (Mage = 23.70; SD = 2.26) who carried out three different training tasks for four weeks: Situation in the middle court (MC); situation in the middle court followed by a counterattack in the opposite court (FB); half court situation followed by two full court counterattack situations (CB). GPS Polar Team Pro(c) was used to monitoring the physical load. Internal physical load and external physical load variables were measured. One-way ANOVA was performed to explore the main differences between the different types of tasks and player positions on each of the dependent variables. The results show that FB tasks involve a higher internal load, while CB tasks involve a greater external load. Regarding the type of players, the exteriors reached higher values in the different variables analyzed. Therefore, it has been found that different training tasks imply different physical demands. Specifically, using training tasks that reproduce the dynamics of competition imply an increase in conditional load. (c) 2021, Federacion Extremena de Balonmano, University of Extremadura. All rights reserved.
+
+DECISIÓN: [  ] INCLUIR  [  ] EXCLUIR  [  ] DUDOSO
+JUSTIFICACIÓN:
+
+
+═══════════════════════════════════════════════════════════════════════════
+
+ARTÍCULO 39 [Score: 21]
+---------------------------------------------------------------------------
+
+TÍTULO: Advancements in Image Caption Bots: A Deep Learning Approach
+
+ABSTRACT:
+In recent years, artificial intelligence (AI) has changed the area of computer vision, and image captioning is one of the many applications that have benefited from these advancements. An image caption bot is an intelligent system that generates a textual description of an image. This research paper will explore the development of image caption bots, the underlying technologies, and the various techniques used to build these systems. Image caption bots are developed with the help of deep learning models (DLM) such as convolutional neural networks (CNNs) the most popular nowadays and recurrent neural networks (RNN s) which is also popular in researchers. Featureextraction has been done from the images with CNN sand RNN s are used to generate the captions. These deep-learning models have significantly improved the accuracy and performance of image captioning systems. During training, the CNN extracts the relevant features from the images, and the RNN generates the corresponding captions. In order to decrease the discrepancy between generated and ground truth captions, the model is trained. The accuracy and efficiency of image caption procedures could be greatly increased by using the image caption bots developed in this research. These systems have several applications and can greatly aid visually impaired individuals in understanding images, assist search engines to better index and search images, and improve the accessibility of social media platforms for users with disabilities. Further research in this field could lead to more accurate and comprehensive Image captioning systems.
+
+DECISIÓN: [  ] INCLUIR  [  ] EXCLUIR  [  ] DUDOSO
+JUSTIFICACIÓN:
+
+
+═══════════════════════════════════════════════════════════════════════════
+
+ARTÍCULO 40 [Score: 21]
+---------------------------------------------------------------------------
+
+TÍTULO: ... del salto vertical en jugadoras de baloncesto Effects of combined plyometric and resistance training in biomechanical variables of the vertical jump in basketball
+
+ABSTRACT:
+... resistance training in the jump performance and the variables of ... Twenty five woman basketball players participated in this ... the jumping performance in women basketball players and ...
+
+DECISIÓN: [  ] INCLUIR  [  ] EXCLUIR  [  ] DUDOSO
+JUSTIFICACIÓN:
+
+
+═══════════════════════════════════════════════════════════════════════════
+
+ARTÍCULO 41 [Score: 21]
+---------------------------------------------------------------------------
+
+TÍTULO: Action Recognition in Basketball with Inertial Measurement Unit-Supported Vest
+
+ABSTRACT:
+In this study, an action recognition system was developed to identify fundamental basketball movements using a single Inertial Measurement Unit (IMU) sensor embedded in a wearable vest. This study aims to enhance basketball training by providing a high-performance, low-cost solution that minimizes discomfort for athletes. Data were collected from 21 collegiate basketball players, and movements such as dribbling, passing, shooting, layup, and standing still were recorded. The collected IMU data underwent preprocessing and feature extraction, followed by the application of machine learning algorithms including KNN, decision tree, Random Forest, AdaBoost, and XGBoost. Among these, the XGBoost algorithm with a window size of 250 and a 75% overlap yielded the highest accuracy of 96.6%. The system demonstrated superior performance compared to other single-sensor systems, achieving an overall classification accuracy of 96.9%. This research contributes to the field by presenting a new dataset of basketball movements, comparing the effectiveness of various feature extraction and machine learning methods, and offering a scalable, efficient, and accurate action recognition system for basketball.
+
+DECISIÓN: [  ] INCLUIR  [  ] EXCLUIR  [  ] DUDOSO
+JUSTIFICACIÓN:
+
+
+═══════════════════════════════════════════════════════════════════════════
+
+ARTÍCULO 42 [Score: 21]
+---------------------------------------------------------------------------
+
+TÍTULO: Comparison of countermovement and preferred-style jump biomechanics in male basketball players
+
+ABSTRACT:
+The purpose of this study was to investigate and compare the biomechanics of counter-movement (CMJ) and preferred-style (PrefJ) jumps. Eight male basketball players (age: 19 +/- 1 year; height: 1.84 +/- 0.14 m; mass: 92.8 +/- 11.4 kg) participated in a cross-sectional study for which they performed max effort CMJ and PrefJ while motion capture and force plate data were recorded. The CMJ were performed according to common procedures. For the PrefJ, the eight players chose to use a short approach run and a step-in jump, with a clear lead and trail leg foot contact pattern. Vertical ground reaction forces (GRF), center-of-mass (COM) parameters, as well as hip, knee, and ankle flexion angles, extension velocities, net joint moments, powers, and work were all calculated and used for analysis. Bi-lateral data from the CMJ were averaged, whereas lead and trail leg data from the PrefJ were kept separated. The PrefJ was characterized by greater jump height and GRF and shorter contact times. Joint-level differences indicated that the PrefJ was characterized by larger joint kinetics. Importantly, very few biomechanical variables of the CMJ and PrefJ were correlated, which suggests that each jump type is characterized by unique movement strategies. Since PrefJ may better represent athlete-and sport-specific movement pattern, these findings could have implications for assessing and monitoring neuromuscular performance of basketball players. (c) 2021 by the authors. Licensee MDPI, Basel, Switzerland.
+
+DECISIÓN: [  ] INCLUIR  [  ] EXCLUIR  [  ] DUDOSO
+JUSTIFICACIÓN:
+
+
+═══════════════════════════════════════════════════════════════════════════
+
+ARTÍCULO 43 [Score: 21]
+---------------------------------------------------------------------------
+
+TÍTULO: From data to action: a scoping review of wearable technologies and biomechanical assessments informing injury prevention strategies in sport
+
+ABSTRACT:
+Background The purpose of this scoping review was to evaluate the current use of technologies in sports settings for training adaptation and injury prevention. The review aimed to map the existing literature, identify key concepts and themes, and highlight gaps in research, thus offering guidance for future studies. Methods This study followed the guidelines of the PRISMA extension for scoping reviews and a search in four major databases was conducted. Results A total of 21 studies were included. The findings highlighted the widespread use of various technologies, including wearable devices and force plates, to monitor athletes' performance and inform evidence-based decision-making in training and injury prevention. Variables such as Player Load, changes of direction, and acute chronic workload ratio were identified as key metrics in injury prediction. Conclusions This review uncovers a dynamic field of research in athlete injury prevention, emphasizing the extensive use of varied technologies. A key finding is the pivotal role of Player Load data, which offers nuanced insights for customizing training loads according to sport-specific demands, player positions, and the physical requirements of various activities. Additionally, the review sheds light on the utility of tools like force plates in assessing fatigue, aiding recovery, and steering injury rehabilitation, particularly in sports prone to knee and ankle injuries. These insights not only enhance our understanding of injury prevention but also provide a strategic direction for future research, aiming to boost athlete safety, performance, and career longevity.
+
+DECISIÓN: [  ] INCLUIR  [  ] EXCLUIR  [  ] DUDOSO
+JUSTIFICACIÓN:
+
+
+═══════════════════════════════════════════════════════════════════════════
+
+ARTÍCULO 44 [Score: 21]
+---------------------------------------------------------------------------
+
+TÍTULO: Low-dye taping may enhance physical performance and muscle activation in basketball players with overpronated feet
+
+ABSTRACT:
+BACKGROUND: Low-dye taping (LTD) is widely used by athletes and medical practitioners but the research regarding its impacts on athletic performance is lacking. This study investigated the effects of using low-dye taping on plyometric performance and muscle activities in recreational basketball players with overpronated feet. METHODS: Twelve collegiate males with at least three years basketball training experience and navicular drop (ND) value >=10 mm performed the navicular drop, drop jump and countermovement jump tests. Surface electromyography of selected lower limb muscles were observed during bilateral free squat. All tests in non-taped (NT) and taped (TAP) conditions were counterbalanced using repeated crossover study design. Paired t-test with an alpha level of 0.05 and non-clinical magnitude-based decision (MBD) with standardized effects were used to analyze data. RESULTS: Contact time and reactive strength index (RSI) in the TAP condition were significantly shorter (p = 0.041) and higher (p<0.01) than the NT condition respectively. No significant difference in CMJ performance between NT and TAP was observed. MBD demonstrated clear effects on both ND (standardized effect: -1.54+/-0.24), flight time (standardized effect: 0.24+/-0.30), contact time (standardized effect: -0.27+/-0.21), RSI (standardized effect: 0.69+/-0.35) and eccentric activities of inferior gluteus maximus (standardized effect: 0.23+/-0.35), gluteus medius (standardized effect: 0.26+/-0.29) and tibialis anterior (standardized effect: 0.22+/-0.06). CONCLUSIONS: LDT is effective in correcting overpronated feet by increasing ND height. Meanwhile, it provides a small increase in RSI and gluteal muscle activity during the eccentric (down) phase of the bilateral squat, and without affecting CMJ performance. Conditioning coaches or therapists may use LDT to enhance gluteal activation for reducing injury occurrence and reactive strength performance in drop jump tasks.
+
+DECISIÓN: [  ] INCLUIR  [  ] EXCLUIR  [  ] DUDOSO
+JUSTIFICACIÓN:
+
+
+═══════════════════════════════════════════════════════════════════════════
+
+ARTÍCULO 45 [Score: 21]
+---------------------------------------------------------------------------
+
+TÍTULO: Investigation of Force Plate Jump Testing Metrics Relevant to Return to Play Decision Making in Basketball Athletes After Anterior Cruciate Ligament Reconstruction
+
+ABSTRACT:
+Force plate vertical jump testing can identify persistent lower limb asymmetries after anterior cruciate ligament reconstruction (ACLR). Unfortunately, there is no consensus on which vertical jump task, nor the hundreds of available metric assessment combinations that are relevant to basketball athletes after ACLR. # Purpose The purpose of this study was to examine the jump performances of high school and collegiate male basketball athletes in the final stages of ACLR rehabilitation to 1) establish referenceable between-limb symmetry scores, and 2) identify metrics that best detect between-limb asymmetry during common vertical jump tasks. # Study Design Retrospective cohort examination # Methods Forty-nine male high school and collegiate basketball athletes who underwent primary ACLR were examined using a dual force plate system in the final stages rehabilitation. Participants were subdivided into two groups: athletes who exhibited above or below 90% isokinetic quadriceps peak torque limb symmetry index (LSI). Select jump metrics were collected from three jumping tasks: double-leg countermovement jump (DL-CMJ), single-leg countermovement jump (SL-CMJ), and single-leg repeat hop (SL-RH). Referenceable LSI jump scores were reported using descriptive analysis and compared between the two groups using independent samples t-tests. # Results Significant differences in LSI between the two groups were identified (p< 0.05) during the DL-CMJ: eccentric rate of force development (MD= -22.6), concentric impulse (MD= -22.4), concentric impulse 100ms (MD= -24.0), contact time (MD= -.43), and peak take-off force (MD= -12.7), and during the SL-RH: jump height (MD= -12.4) and flight time:contact time (MD= 13.3). No significant differences were found during SL-CMJ testing. # Conclusions In the final phases of ACLR rehabilitation, basketball athletes who exhibit quadriceps strength asymmetry also demonstrated greater asymmetry during double-leg and single-leg reactive jumping tasks but not during single-leg countermovement jumps suggesting the importance of a battery of jump tests to ensure adequate restoration of physical qualities required for the sport. # Level of Evidence Level 3.
+
+DECISIÓN: [  ] INCLUIR  [  ] EXCLUIR  [  ] DUDOSO
+JUSTIFICACIÓN:
+
+
+═══════════════════════════════════════════════════════════════════════════
+
+ARTÍCULO 46 [Score: 20]
+---------------------------------------------------------------------------
+
+TÍTULO: Machine learning-based analysis of defensive strategies in basketball using player movement data
+
+ABSTRACT:
+The analysis of basketball strategies has traditionally relied on manual observation and limited data. As tracking technology progresses, there is potential for applying Artificial Intelligence specifically to strategy, delivering insights into defensive techniques to the teams. This research aims to develop a hybrid machine learning model combining Long-Short-Term Memory (LSTM) and Convolutional Neural Networks (CNN) to classify and analyze defensive basketball strategies, specifically identifying switch and trap plays. The study uses large-scale tracking data to understand the team's defensive behavior better. The proposed hybrid model integrates LSTM to identify temporal features of players' motion and CNN to recognize spatial patterns across the court. The model was trained and evaluated on the National Basketball Association's (NBA) SportVU tracking data, which includes over 32,000 possessions. Basic operations included standardizing the player's position and reformatting half-court representations into grids. Automatic annotations were evaluated based on accuracy, precision, recall, and F1 score and compared with manual annotations. When implemented independently, the hybrid model decided switches and traps with an overall accuracy of 91.4%, higher than basic methods such as LSTM and CNN. The spatial density approach and temporal sequence showed the deformations in defensive structures, and the hybrid model had immense benefits in distinguishing the situations that called for switches and traps. The proposed hybrid model successfully categorizes and identifies defensive basketball moves and provides coaches and players with a strong tool to evaluate defensive tactics. This investigation has demonstrated the importance of using supervised machine learning models for real-time tactical analysis in sports, and future research in automated strategy evaluation and game planning has been laid out.
+
+DECISIÓN: [  ] INCLUIR  [  ] EXCLUIR  [  ] DUDOSO
+JUSTIFICACIÓN:
+
+
+═══════════════════════════════════════════════════════════════════════════
+
+ARTÍCULO 47 [Score: 20]
+---------------------------------------------------------------------------
+
+TÍTULO: El Ratio Agudo:Cr'onico en jugadores profesionales en baloncesto - ?es una herramienta 'util para el control de la carga?
+
+ABSTRACT:
+The increasing number of competitions in professional basketball has increased the interest in controlling player loads. The Acute:Chronic Workload Ratio is a very common tool for controlling load variation in professional teams. However, there are specific situations in which the ACWR is limited if no historical load values are available. The objective of this intervention was to analyze the workload of a professional basketball team through the ACWR, including a retrospective review of its curve for those scenarios in which it is desired to obtain accurate values of injury risk without players' previous load values. A ten-player professional men's team participated in this study. WIMU Pro brand inertial devices were used to quantify player load during training. The variables in this study were objective and subjective external load, acute load and chronic load. The results show the existence of injuries when the load is disproportionately increased and enters very high risk values. The incidence of injury is 20% when the risk values are exceeded. The study corroborates that the Acute:Chronic Workload Ratio is a practical and useful tool to monitor the load and its evolution throughout the mesocycle without further statistical analysis. In addition, it is useful to know when to control the players' loads from an eminently practical point of view, finding non-causal relationships with the appearance of injuries. A retrospective review of the values is recommended if it is desired to refine the injury risk value in those measurements where pre-intervention load rates are not available. ABSTRACT FROM AUTHOR
+
+DECISIÓN: [  ] INCLUIR  [  ] EXCLUIR  [  ] DUDOSO
+JUSTIFICACIÓN:
+
+
+═══════════════════════════════════════════════════════════════════════════
+
+ARTÍCULO 48 [Score: 20]
+---------------------------------------------------------------------------
+
+TÍTULO: Predictive modeling of the ratings of perceived exertion during training and competition in professional soccer players
+
+ABSTRACT:
+Objectives: Evaluate the ability of predicting the ratings of perceived exertion from the external load variables in professional soccer players through a chronological perspective (i.e., past features values are considered additional features) through machine learning models by considering the playing position. Design: Prospective cohort study.Methods: Thirty-eight elite soccer players aged 19-27 years were observed during 151 training sessions, 44 matches across a full season. External load variables (58 derived from Global Positioning System and 30 from accelerometers) and the internal load derived from ratings of perceived exertion were collected for each player and each session and match. Machine learning models (linear regression, K-NN, decision trees, random forest, elastic net regression, XGBoost) were compared and interpreted in order to deepen the relationship between external load variables and ratings of perceived exertion according to the player position in a predictive perspective.Results: Application of the machine learning models on the dataset provided enough predictive power to reduce the Root Mean Squared Error of 60 % from dummy predictions. The most accurate models (Root Mean Squared Error & AP; 1.1 for random forest and = 1 for XGBoost) highlighted a memory effect in subsequent ratings of perceived exertion values. Past ratings of perceived exertion values over one month were the strongest predicting factors of ratings of perceived exertion as compared to various external load indicators.Conclusions: The tree-based machine learning models showed statistically significant predictive ability, indicating valuable information for understanding the training load responses based on ratings of perceived exertion changes. & COPY; 2023 Sports Medicine Australia. Published by Elsevier Ltd. All rights reserved.
+
+DECISIÓN: [  ] INCLUIR  [  ] EXCLUIR  [  ] DUDOSO
+JUSTIFICACIÓN:
+
+
+═══════════════════════════════════════════════════════════════════════════
+
+ARTÍCULO 49 [Score: 20]
+---------------------------------------------------------------------------
+
+TÍTULO: Predication of ncaa bracket using recurrent neural network and combinatorial fusion
+
+ABSTRACT:
+In this study, we present a new framework for the prediction of bracket-based competitions, using the Men's NCAA Division 1 basketball championship tournament as an exemplar. The framework consists of the construction of a new classification model using recurrent neural network and the integration of this model with other machine learning models using combinatorial fusion. We first decide three preprocess steps for feature selection: Transform the dataset, merge highly-correlated features, and select and order relevant features. Then the classification model, RNN*, leverages the differences in these factors between two teams to forecast the winning probabilities of each potential game. We also compare this new model with other four classic models, support vector machine (SVM), logistic regression (LOGIT), k-nearest neighbors (KNN) and random forest (RF), using the same features using the Log Loss function. Our results show that RNN has the best and most stable performance, with log loss score of 0.54 exceeding Seed-based benchmark method (0.59). Furthermore, we integrate these five models using combinatorial fusion which takes cognitive diversity between models into consideration. Results documented that in the 2016 competition, prediction accuracy rate increases from 70% for the best individual model to 75% for combined models. (c) 2018 IEEE.
+
+DECISIÓN: [  ] INCLUIR  [  ] EXCLUIR  [  ] DUDOSO
+JUSTIFICACIÓN:
+
+
+═══════════════════════════════════════════════════════════════════════════
+
+ARTÍCULO 50 [Score: 20]
+---------------------------------------------------------------------------
+
+TÍTULO: The preparation period in basketball: Training load and neuromuscular adaptations
+
+ABSTRACT:
+Purpose: To investigate the effect of the preparation period on neuromuscular characteristics of 12 professional (PRO) and 16 semiprofessional (SEMIPRO) basketball players and relationships between training-load indices and changes in neuromuscular physical performance. Methods: Before and after the preparation period, players underwent a countermovement jump (CMJ) test followed by a repeated change-of-direction (COD) test consisting of 4 levels with increasing intensities. The peripheral neuromuscular functions of the knee extensors (peak torque [PT]) were measured using electrical stimulations after each level (PT1, PT2, PT3, and PT4). Furthermore, PT Max (the highest value of PT) and PT Dec (PT decrement from PT Max to PT4) were calculated. Results: Trivial to small (effect size [ES] = -0.17 to 0.46) improvements were found in CMJ variables, regardless of competitive level. After the preparation period, peripheral fatigue induced by a COD test was similarly reduced in both PRO (PT Dec: from 27.8% [21.3%] to 11.4% [13.7%]; ES = -0.71; 90% confidence interval [CI], +/-0.30) and SEMIPRO (PT Dec: from 26.1% [21.9%] to 10.2% [8.2%]; ES = -0.69; 90% CI, +/-0.32). Moderate to large relationships were found between session rating of perceived exertion training load and changes in peak power output (PPO) measured during the CMJs (rs [90% confidence interval]: PPOabs, -.46 [+/-.26]; PPOrel, -.53 [+/-.23]) and in some PTs measured during the COD test (PT1, -.45 [+/-.26]; PT2, -.44 [+/-.26]; PT3, -.40 [+/-.27]; and PT Max, -.38 [+/-.28]). Conclusions: The preparation period induced minimal changes in the CMJ, while the ability to sustain repeated COD efforts was improved. Reaching high session rating of perceived exertion training loads might partially and negatively affect the ability to produce strength and power. (c) 2018 Human Kinetics, Inc.
+
+DECISIÓN: [  ] INCLUIR  [  ] EXCLUIR  [  ] DUDOSO
+JUSTIFICACIÓN:
+
+
+═══════════════════════════════════════════════════════════════════════════
+

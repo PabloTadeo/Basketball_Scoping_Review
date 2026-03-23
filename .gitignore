@@ -1,0 +1,25 @@
+# ── R / RStudio ──────────────────────────────────────────
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+.Renviron
+.Rprofile
+
+# ── System files ────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── Temporary & lock files ──────────────────────────────
+~$*
+*.tmp
+*.swp
+*.swo
+*~
+.~lock.*
+
+# ── Large binary / data files (add exceptions as needed)
+*.asreview
+
+# ── Claude Code local settings ─────────────────────────
+.claude/

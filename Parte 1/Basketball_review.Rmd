@@ -1,0 +1,261 @@
+---
+title: "Basketball_Review"
+author: "Pablo Tadeo Ríos-Gallardo, PhD."
+date: "2026-01-15"
+output: html_document
+---
+
+# Proceso Nuclear + Deduplicación
+
+```{r setup, include=FALSE}
+# --- SCRIPT FINAL CORREGIDO (Opción Nuclear + Deduplicación) ---
+if(!require(revtools)) install.packages("revtools")
+if(!require(stringi)) install.packages("stringi")
+library(revtools)
+library(stringi)
+
+print("📂 Selecciona tu archivo 'basket_raw.ris' (el original):")
+ruta_archivo <- file.choose()
+
+print("☢️ Iniciando limpieza nuclear (Forzando ASCII)...")
+
+# 1. LECTURA BINARIA Y LIMPIEZA
+con <- file(ruta_archivo, "rb")
+raw_data <- readBin(con, "raw", n = file.info(ruta_archivo)$size)
+close(con)
+
+texto_sucio <- rawToChar(raw_data, multiple = FALSE)
+# Limpieza agresiva de caracteres raros
+texto_limpio <- iconv(texto_sucio, from = "UTF-8", to = "ASCII//TRANSLIT", sub = " ")
+
+# Guardamos el archivo limpio temporal
+archivo_nuclear <- "basket_nuclear_clean.ris"
+writeLines(texto_limpio, archivo_nuclear)
+
+# 2. CARGA Y DEDUPLICACIÓN
+print("📚 Cargando datos limpios...")
+data_raw <- read_bibliography(archivo_nuclear)
+print(paste("✅ Referencias leídas correctamente:", nrow(data_raw)))
+
+print("⏳ Iniciando deduplicación (Match Function corregida)...")
+
+# --- AQUÍ ESTABA EL ERROR, YA CORREGIDO (fuzzdist) ---
+duplicados <- find_duplicates(
+  data_raw, 
+  match_variable = "title", 
+  match_function = "fuzzdist", # Corregido: antes decía fuzzydist
+  threshold = 0.05
+)
+
+data_clean <- extract_unique_references(data_raw, duplicados)
+
+# 3. RESULTADOS Y EXPORTACIÓN
+n_original <- nrow(data_raw)
+n_final <- nrow(data_clean)
+
+print(paste("------------------------------------------------"))
+print(paste("📊 REPORTE FINAL DE VICTORIA:"))
+print(paste("Referencias originales:", n_original))
+print(paste("Referencias ÚNICAS:", n_final))
+print(paste("Duplicados eliminados:", n_original - n_final))
+print(paste("------------------------------------------------"))
+
+write_bibliography(data_clean, filename = "basket_clean_FINAL.ris", format = "ris")
+print("✅ ¡LISTO! Archivo 'basket_clean_FINAL.ris' creado exitosamente.")
+```
+
+#Parche 
+
+```{r}
+# --- PARCHE PARA ELIMINAR "NA" EN CAMPOS NUMÉRICOS ---
+
+# 1. Leemos el archivo final como texto plano (línea por línea)
+# Asegúrate de seleccionar el archivo 'basket_clean_FINAL.ris'
+print("📂 Selecciona el archivo 'basket_clean_FINAL.ris' que falló:")
+ruta_archivo <- file.choose()
+
+lineas <- readLines(ruta_archivo, warn = FALSE, encoding = "UTF-8")
+
+# 2. Reemplazamos los "NA" problemáticos
+# Buscamos específicamente etiquetas que deben ser números (Year, Volume, Start Page)
+# La expresión regular busca la etiqueta seguida de "NA" y la cambia por vacío.
+
+print("🔧 Reparando campos numéricos con 'NA'...")
+
+# Arreglar Años (PY y Y1)
+lineas <- gsub("PY  - NA", "PY  - ", lineas) 
+lineas <- gsub("Y1  - NA", "Y1  - ", lineas)
+
+# Arreglar Volumen, Número y Páginas (por si acaso)
+lineas <- gsub("VL  - NA", "VL  - ", lineas)
+lineas <- gsub("IS  - NA", "IS  - ", lineas)
+lineas <- gsub("SP  - NA", "SP  - ", lineas)
+lineas <- gsub("EP  - NA", "EP  - ", lineas)
+
+# 3. Guardar el archivo reparado
+archivo_reparado <- "basket_ASREVIEW_READY.ris"
+writeLines(lineas, archivo_reparado)
+
+print(paste("✅ ¡LISTO! El archivo reparado se llama:", archivo_reparado))
+print("Sube ESTE archivo nuevo a ASReview.")
+```
+#Retracted check
+
+```{r}
+# --- DIAGNÓSTICO RÁPIDO DE RETRACTADOS ---
+library(revtools)
+
+# Carga el archivo listo
+data <- read_bibliography("basket_ASREVIEW_READY.ris")
+
+# Busca la palabra "retracted" en el título (sin importar mayúsculas/minúsculas)
+basura <- grep("retracted", data$title, ignore.case = TRUE, value = TRUE)
+
+# Resultado
+if(length(basura) > 0) {
+  print(paste("⚠️ ALERTA: Se encontraron", length(basura), "papers marcados como retractados."))
+  print(basura) # Te muestra cuáles son
+} else {
+  print("✅ LIMPIO: No se detectaron papers con la etiqueta 'Retracted' en el título.")
+}
+```
+
+#Script clean retracted papers
+
+```{r}
+# --- SCRIPT DE LIMPIEZA DE RETRACTADOS ---
+if(!require(revtools)) install.packages("revtools")
+library(revtools)
+
+# 1. Cargar el archivo que ya estaba listo para ASReview
+print("📂 Selecciona el archivo 'basket_ASREVIEW_READY.ris':")
+ruta_archivo <- file.choose()
+
+# Leemos
+data <- read_bibliography(ruta_archivo)
+print(paste("Entrada:", nrow(data), "papers."))
+
+# 2. Identificar los retractados (Case insensitive)
+# Buscamos "retracted" en el título
+indices_basura <- grep("retracted", data$title, ignore.case = TRUE)
+
+# 3. Eliminar las filas malas
+if(length(indices_basura) > 0) {
+  data_clean <- data[-indices_basura, ] # El signo menos elimina esas filas
+  
+  print(paste("🚫 Se han eliminado", length(indices_basura), "papers retractados."))
+  print(paste("✅ Quedan", nrow(data_clean), "papers legítimos."))
+  
+  # 4. Exportar la VERSIÓN MAESTRA FINAL
+  write_bibliography(data_clean, filename = "basket_MASTER_NO_RETRACTED.ris", format = "ris")
+  
+  print("💾 Archivo guardado como: 'basket_MASTER_NO_RETRACTED.ris'")
+  print("👉 ESTE es el que debes subir a ASReview.")
+  
+} else {
+  print("No se encontraron retractados. Todo estaba limpio.")
+}
+```
+#Delete NA Residuals
+
+```{r}
+# --- SCRIPT DE PULIDO FINAL (ELIMINAR "NA" RESIDUALES) ---
+
+# 1. Selecciona el archivo que tiene los retractados eliminados
+print("📂 Selecciona 'basket_MASTER_NO_RETRACTED.ris':")
+ruta_archivo <- file.choose()
+
+# 2. Leemos como texto puro
+lineas <- readLines(ruta_archivo, warn = FALSE, encoding = "UTF-8")
+
+print("🔧 Eliminando 'NA' re-introducidos por R...")
+
+# 3. Reemplazo quirúrgico (Borra NA en campos numéricos clave)
+# Año
+lineas <- gsub("PY  - NA", "PY  - ", lineas)
+lineas <- gsub("Y1  - NA", "Y1  - ", lineas)
+# Volumen/Issue
+lineas <- gsub("VL  - NA", "VL  - ", lineas)
+lineas <- gsub("IS  - NA", "IS  - ", lineas)
+# Páginas/DOI/Otros
+lineas <- gsub("SP  - NA", "SP  - ", lineas)
+lineas <- gsub("EP  - NA", "EP  - ", lineas)
+lineas <- gsub("DO  - NA", "DO  - ", lineas)
+lineas <- gsub("SN  - NA", "SN  - ", lineas) # ISSN
+
+# 4. Guardar la VERSIÓN DORADA
+archivo_final <- "basket_GOLDEN_READY.ris"
+writeLines(lineas, archivo_final)
+
+print(paste("✅ ¡LISTO! Sube este archivo: '", archivo_final, "' a ASReview."))
+print("Este archivo ya no tiene retractados Y tiene el formato numérico correcto.")
+```
+#Convert .ris to .csv file
+
+```{r}
+# --- CONVERTIDOR FINAL A CSV PARA ASREVIEW ---
+if(!require(revtools)) install.packages("revtools")
+library(revtools)
+
+# 1. Selecciona tu archivo "GOLDEN"
+print("📂 Por favor, selecciona el archivo 'basket_GOLDEN_READY.ris':")
+ruta_archivo <- file.choose()
+
+# 2. Leer la data
+data <- read_bibliography(ruta_archivo)
+print(paste("Lectura exitosa. Procesando", nrow(data), "referencias..."))
+
+# 3. Limpieza final de nombres de columnas (para que ASReview las ame)
+# Convertimos todo a minúsculas para evitar problemas
+names(data) <- tolower(names(data))
+
+# Aseguramos que existan las columnas clave (Title, Abstract)
+if("ti" %in% names(data)) names(data)[names(data) == "ti"] <- "title"
+if("ab" %in% names(data)) names(data)[names(data) == "ab"] <- "abstract"
+if("au" %in% names(data)) names(data)[names(data) == "au"] <- "authors"
+if("py" %in% names(data)) names(data)[names(data) == "py"] <- "year"
+if("do" %in% names(data)) names(data)[names(data) == "do"] <- "doi"
+
+# 4. Exportar a CSV (Excel)
+archivo_csv <- "basket_ASREVIEW_FINAL.csv"
+write.csv(data, archivo_csv, row.names = FALSE, fileEncoding = "UTF-8")
+
+print("------------------------------------------------------")
+print(paste("✅ ¡ÉXITO! Archivo creado:", archivo_csv))
+print("👉 Ve a ASReview, crea proyecto nuevo y sube ESTE archivo .csv")
+print("------------------------------------------------------")
+```
+#Parche to ASREVIEW
+
+```{r}
+# --- PARCHE DEFINITIVO PARA ASREVIEW (EN R) ---
+
+# 1. Selecciona el archivo CSV que falló
+print("📂 Selecciona el archivo 'basket_ASREVIEW_FINAL.csv':")
+ruta_archivo <- file.choose()
+
+# 2. Leer el CSV respetando el formato
+# check.names = FALSE evita que R cambie espacios por puntos
+datos <- read.csv(ruta_archivo, check.names = FALSE, encoding = "UTF-8")
+
+# 3. EL TRUCO: Cambiar el nombre de la columna 'label'
+# ASReview se confunde con 'label', así que la renombramos a 'record_id'
+if("label" %in% names(datos)) {
+  names(datos)[names(datos) == "label"] <- "record_id"
+  print("🔧 Columna 'label' detectada y renombrada a 'record_id'.")
+} else {
+  # Si no encuentra 'label', renombramos la primera columna por seguridad
+  colnames(datos)[1] <- "record_id"
+  print("🔧 Primera columna renombrada a 'record_id' por seguridad.")
+}
+
+# 4. Exportar el archivo BLINDADO
+archivo_salida <- "basket_ASREVIEW_FIXED_LOCAL.csv"
+write.csv(datos, archivo_salida, row.names = FALSE, fileEncoding = "UTF-8")
+
+print("------------------------------------------------------")
+print(paste("✅ ¡HÁGASE LA LUZ! Archivo creado:", archivo_salida))
+print("👉 Sube ESTE archivo a ASReview y funcionará a la primera.")
+print("------------------------------------------------------")
+```
+
